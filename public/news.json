@@ -1,26 +1,26 @@
 {
-  "updated_at": "30 Nov 2026, 04:12 UTC",
+  "updated_at": "30 Nov 2026, 15:47 UTC",
   "total_count": 120,
   "market": [
     {
       "symbol": "BTC/USD",
-      "price": "$60,410",
-      "change": 1.93
+      "price": "$58,837",
+      "change": -1.85
     },
     {
       "symbol": "ETH/USD",
-      "price": "$1,675",
-      "change": 2.0
+      "price": "$1,634",
+      "change": -1.58
     },
     {
       "symbol": "SOL/USD",
-      "price": "$71.92",
-      "change": 2.35
+      "price": "$70.68",
+      "change": -1.98
     },
     {
       "symbol": "BNB/USD",
-      "price": "$558",
-      "change": 1.38
+      "price": "$551",
+      "change": -0.21
     },
     {
       "symbol": "S&P 500",
@@ -46,26 +46,437 @@
   "predictions": [
     {
       "title": "Hyperliquid airdrop by ....? ",
-      "probability": "36%"
+      "probability": "37%"
     },
     {
       "title": "MegaETH airdrop by...?",
-      "probability": "10%"
-    },
-    {
-      "title": "Xi Jinping out before 2027?",
-      "probability": "2%"
+      "probability": "8%"
     },
     {
       "title": "Democratic Presidential Nominee 2028",
-      "probability": "12%"
+      "probability": "11%"
     },
     {
       "title": "Presidential Election Winner 2028",
-      "probability": "9%"
+      "probability": "10%"
     }
   ],
   "articles": [
+    {
+      "id": "92a2b5cb9c6906035c2864fa225e1940",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMWNWNWNUTnNLeVhXb0k5dktJM21Yb2Utalpjc3ltYzRLVW5DTGI5Z1c0NHNUSnBjTzZLZE1qZElEeUVBX1cxMFh4QkR4VThETWFyQWpIUDRqVGdhRmxRbmsxbmZVRlRGMGVDLTZodlBPeWswVy1NQWg2VDkyQWM0Um5oRHFyekdCUlJNRy0zRHlzOUJYRWwtSzhyNlVLLUliOFQ0NjVNMGF4NnMtY1NVai1nV19fNmpaWHFEcDhHRVRmOWxtaF9UaWlfZVJXS1NZVTYwaEhfRENLaUhpZFFZbTE5SU1UTUdDV3I4WnVqWG5NUDJpVXRPSkpwRncxRU9KSzQ5S2ZYZw?oc=5",
+      "en": {
+        "title": "ARTICLE",
+        "summary": "Article. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "প্রবন্ধ",
+        "summary": "প্রবন্ধ। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "578c137ddc4cf55c555d3db212d65539",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "CORPORATE ACTION",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRGRGdUtodWxKOWo0Tm0zNkFmY2gtNGxCTHZEM2FxQkE1U1otWm9vLTdqSG5TYlM4ZlhIVWtBYzdjdFZIMXJJNmlfd2tTSTI0VTBGZDlUVlhDcTFKc2w5NVlyNHRuaEQ1ZHRtX2wtUmpSZlRyN1RRd3JidzRFQ0hQaEN4ekhnOUVtYmJSSGUwXzFZeG1WNUJfT3pUWk9jb3hT?oc=5",
+      "en": {
+        "title": "FEDERAL WORKFORCE FALLOUT: LIFE AFTER LAYOFFS – REBUILDING CAREERS AND FINDING RESILIENCE",
+        "summary": "Federal Workforce Fallout: Life After Layoffs – Rebuilding Careers and Finding Resilience. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "ফেডারেল ওয়ার্কফোর্স ফলআউট: ছাঁটাইয়ের পরে জীবন - কেরিয়ার পুনর্গঠন এবং স্থিতিস্থাপকতা সন্ধান করা",
+        "summary": "ফেডারেল ওয়ার্কফোর্স ফলআউট: ছাঁটাইয়ের পরে জীবন - কেরিয়ার পুনর্গঠন এবং স্থিতিস্থাপকতা সন্ধান করা। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "61717aa9e6785161b12367537cfcf911",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "CORPORATE ACTION",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanYxRHFpY1RFemsxMUl1WUcyQUh4UlN2WHBILTlhUjNTMDRIckt3dlNvZ0pTeHRES2Y2TW5fdzBhSHdGYmVfVHFjYlRLcTk2bF9VY3V3dXgzUHlBZ1IxS3c0Y0p0eHBSRGVjZHpGVmNrbVlHY3JQTGYtQTNXZVA0RHh2WjhBVnV3?oc=5",
+      "en": {
+        "title": "PHARMA LAYOFFS ARE EASING, BUT WILL IT LAST?",
+        "summary": "Pharma layoffs are easing, but will it last?. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "ফার্মা ছাঁটাই শিথিল হচ্ছে, কিন্তু এটা কি স্থায়ী হবে?",
+        "summary": "ফার্মা ছাঁটাই সহজ হচ্ছে, কিন্তু এটা কি স্থায়ী হবে? প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "f611ec4057f39328f6fa2ca3b791984f",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "EARNINGS INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$DXY / $SPY",
+        "$SPY"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
+      "en": {
+        "title": "STOCKS JUST HAD THEIR BEST THANKSGIVING WEEK SINCE 2008. BACK THEN, THE S&P 500 PLUNGED ON CYBER MONDAY.",
+        "summary": "Jensen Huang heads to Capitol Hill, Salesforce reports earnings and Friday’s jobs report lands ahead of the Fed’s December decision. Plus, why holiday shoppers shouldn’t count on a 10% credit-card interest rate.",
+        "key_point": "[$DXY / $SPY, $SPY | IMPACT: 10/10] Downside pressure expected on $DXY / $SPY, $SPY; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "2008 সাল থেকে স্টকগুলিতে তাদের সেরা থ্যাঙ্কসগিভিং সপ্তাহ ছিল৷ তারপরে, সাইবার সোমবারে S&P 500 নিমজ্জিত হয়েছিল৷",
+        "summary": "জেনসেন হুয়াং ক্যাপিটল হিলের দিকে যাচ্ছেন, সেলসফোর্স আয়ের প্রতিবেদন করেছে এবং ফেডের ডিসেম্বরের সিদ্ধান্তের আগে শুক্রবারের চাকরির প্রতিবেদন করেছে। এছাড়াও, কেন ছুটির ক্রেতাদের 10% ক্রেডিট-কার্ড সুদের হার গণনা করা উচিত নয়।",
+        "key_point": "[$DXY / $SPY, $SPY | প্রভাব: 10/10] $DXY / $SPY, $SPY-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "63efba2a0ca73472cf6bae780dcdb128",
+      "category": "crypto",
+      "is_urgent": true,
+      "badge": "SECURITY ALERT",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$BNB"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGxiX254TXhJZVhPN0Y2VW03cjJyR2x3Q0l0N3hBMHpaNks4WlFsMWF1WTlTVURyY1JXSXB0SUcwQVBSUlZZa0dhSVdGWERGSjctcWVwUnBRRTBaZmV6bm5lakVqTGFfSG5OaDZiVENlVnl1QkM5UlBYWTc4RXotNVo1V2pUM0hZUEZ2SWNsWnRZXzJEZ3J6cHREVFllV2FNdVdfRXlMQUxBMlRQemxHbHZuSXQ0Qm120gG7AUFVX3lxTFBPbXh0RDZfZzgzVl9OZFlHSXIyTk5rcFJnZjJsTFZjWnY3WHJRUV9RZk43OWJkcGI5S0pOTk1CVkVwZUFGYjRNT0swOGNkbmVOc3pQT3BwcDhZMlhqWWxJd1hJQjhIWDd6al9mRHhxT1dnVjNHbWcwQ3JJci1BNlo1c2tvd1Y0ZjRWZ2o2LTgxcGJpLTN1d1l2WDlCMUltb3VjZGpCR2YzTHhTQUs0T3FVYzVEVnozSWdkZ0E?oc=5",
+      "en": {
+        "title": "ABU DHABI COURT GIVES US ORDERS PRIORITY IN $6.3B NORTH KOREA BINANCE HACK CASE - VOA",
+        "summary": "Abu Dhabi court gives US orders priority in $6.3B North Korea Binance hack case - VOA. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$BNB | IMPACT: 10/10] Downside pressure expected on $BNB; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "আবু ধাবি আদালত $6.3 বিলিয়ন উত্তর কোরিয়া বিন্যান্স হ্যাক মামলায় মার্কিন আদেশকে অগ্রাধিকার দেয় - VOA",
+        "summary": "আবুধাবি আদালত $6.3B উত্তর কোরিয়া বিন্যান্স হ্যাক মামলায় মার্কিন আদেশকে অগ্রাধিকার দেয় - VOA৷ প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$BNB | প্রভাব: 10/10] $BNB-তে প্রত্যাশিত নিম্নমুখী চাপ; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "b705972d4f7e102f16fd6bfb55876e12",
+      "category": "crypto",
+      "is_urgent": true,
+      "badge": "SECURITY ALERT",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$BNB"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVhxNC1GUVpZQjFQRi1lcDFmUmI5QnB2NW9HM0pnSHAzS2E3V0xFVEZyU1hGTnZnaDA4a2hTQm5wbHdCZXNNSDl2UFlxRnNEZXh5SlVSUzJ3bUxTVUNneXhIekdDa00zN08wMlBDZU5TaXQwMDJoVmdhSFBZYV9PQ0tuc2o4VUtweW9LTF9nTUg5Y011WlJlT1BUVklZcFY4dXF6dTQtNlk?oc=5",
+      "en": {
+        "title": "AFTER BINANCE’S $6.3 BILLION HACK, CHANGPENG ZHAO WARNS ABOUT MORE ATTACKS ON CRYPTO IN THE COMING MONTHS",
+        "summary": "After Binance’s $6.3 Billion Hack, Changpeng Zhao Warns About More Attacks on Crypto in the Coming Months. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$BNB | IMPACT: 10/10] Downside pressure expected on $BNB; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "Binance এর $6.3 বিলিয়ন হ্যাক করার পরে, চ্যাংপেং ঝাও আসন্ন মাসগুলিতে ক্রিপ্টোতে আরও আক্রমণ সম্পর্কে সতর্ক করেছেন",
+        "summary": "Binance এর $6.3 বিলিয়ন হ্যাক করার পরে, চ্যাংপেং ঝাও আসন্ন মাসগুলিতে ক্রিপ্টোতে আরও আক্রমণ সম্পর্কে সতর্ক করেছেন। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$BNB | প্রভাব: 10/10] $BNB-তে প্রত্যাশিত নিম্নমুখী চাপ; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "8ffea40c6c47ad82da3fdd9d471d245f",
+      "category": "crypto",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$BTC"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "en": {
+        "title": "BITCOIN ETFS NEAR $6B IN OUTFLOWS BEFORE NOVEMBER’S FINAL SESSION",
+        "summary": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
+        "key_point": "[$BTC | IMPACT: 10/10] Downside pressure expected on $BTC; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "নভেম্বরের চূড়ান্ত অধিবেশনের আগে বিটকয়েন ETFs $6B এর কাছাকাছি বহিঃপ্রবাহে",
+        "summary": "বিটকয়েন ইটিএফগুলি পরপর পাঁচ সপ্তাহে বহিঃপ্রবাহ রেকর্ড করেছে কারণ নভেম্বরের উত্তোলন $5.78 বিলিয়নে পৌঁছেছে এবং মোট নেট সম্পদ $71.34 বিলিয়নে নেমে এসেছে।",
+        "key_point": "[$BTC | প্রভাব: 10/10] $BTC-তে প্রত্যাশিত নিম্নমুখী চাপ; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "b513bb166ed86b97a7df793f24bd953c",
+      "category": "crypto",
+      "is_urgent": true,
+      "badge": "SECURITY ALERT",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "en": {
+        "title": "BUDA SAYS HACKER ACCESSED 190K CUSTOMERS’ DATA BY GUESSING A PASSWORD",
+        "summary": "The Latin American crypto exchange said customer funds and wallets were unaffected.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "বুডা বলেছেন হ্যাকার একটি পাসওয়ার্ড অনুমান করে 190K গ্রাহকের ডেটা অ্যাক্সেস করেছে",
+        "summary": "লাতিন আমেরিকান ক্রিপ্টো এক্সচেঞ্জ বলেছে যে গ্রাহকের তহবিল এবং ওয়ালেটগুলি প্রভাবিত হয়নি।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "f055f65c6f0b0b73ee1578f9547457f3",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQmMzZkc4a05WSHNMS2g2QXlDVDcxRDJGOEwyc29XNjdTSTRmZlpDaHlfVG5FMUE3RDNMc0luZUR5VzBON1NxeDhiSGtsMVlBZHU4aTZQeG9EeE9lUHRYVUtOaDRHWjJFMUF2ck9xcVN6SGFJMG5iSmxxQ2xyY0hGUXUxdWpYQi13VEZLZ2Rmb1BVUQ?oc=5",
+      "en": {
+        "title": "MAKING THE STRAIT OF HORMUZ LESS RELEVANT WOULD COST $40 BILLION, BUT STILL FACES RISKS, IEA WARNS",
+        "summary": "Making the Strait of Hormuz less relevant would cost $40 billion, but still faces risks, IEA warns. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "IEA সতর্ক করেছে",
+        "summary": "হরমুজ প্রণালীকে কম প্রাসঙ্গিক করতে $40 বিলিয়ন খরচ হবে, কিন্তু তারপরও ঝুঁকির সম্মুখীন হবে, আইইএ সতর্ক করেছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "9882da50e3cbafa0b6ec9402f68dd1e9",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOV9GR2RDYWwycl9GcEY5WFVXUDU1SXZ0ZmJ0NVdCN0VYS2Q5dHY3d09QRHdEZ0ZSbGZINXliY285RTM3NFVLYkZIaFhXbEpWUEl0ZXl0WUhxWWpOa1JwSXdmQWdjakxXV3gzRkxJcndsS29GOTVWYjBhRFlsbHh0V0VOUTZVNjRxdzZ5RFdla2lOUTA?oc=5",
+      "en": {
+        "title": "TENSIONS RISE AT RED SEA PORTS AND STRAIT OF HORMUZ",
+        "summary": "Tensions rise at Red Sea ports and Strait of Hormuz. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "লোহিত সাগরের বন্দর ও হরমুজ প্রণালীতে উত্তেজনা বেড়েছে",
+        "summary": "লোহিত সাগরের বন্দর ও হরমুজ প্রণালীতে উত্তেজনা বেড়েছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "17ec8649cfa2618dea0e9466300077c2",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT2JvbFMtc014RU5WNVUzbUZoNkFrMlp4TVE0Q3JZV1ItclVfMU92MXp3TVJzeFZfcUVMMmFGbVZqMWwzNmV1TG4zNzdsc0xKeU5Uc3kzbXdXX3Exd1ZNb25DRHVQbmpYbHBlRnA2RFFGTjdfeTc4dlRmcFFpU1VTa2JMRWhYenFwRTNrV1BVZ1pnOGtvbGluNDhMVk82a01SSllicU9BMkR0MjZrYnFDNEFB?oc=5",
+      "en": {
+        "title": "US FORCES DESTROY IRANIAN SEA DRONE IN STRAIT OF HORMUZ, CENTCOM SAYS",
+        "summary": "US Forces Destroy Iranian Sea Drone in Strait of Hormuz, CENTCOM Says. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "মার্কিন বাহিনী হরমুজ প্রণালীতে ইরানের সামুদ্রিক ড্রোন ধ্বংস করেছে, সেন্টকম বলেছে",
+        "summary": "মার্কিন বাহিনী হরমুজ প্রণালীতে ইরানের সামুদ্রিক ড্রোন ধ্বংস করেছে, সেন্টকম বলেছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "856a3d0a3a8ef014ac36da64bc3b0149",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeDJlQ1RCbXRDRUUyV0tIT1NLeTk0eVdHck1lV3VGdGliNjBFMENoSzF3TXJlUzFISWVUUWpDUHppdFh5dHZfNE9tdFExUUN1eklZVExKZ09RTmxwTFBQQjNZQURJWUtuMWh0Wko2UGFfNkdiLUE3REM4aTlYZmlWVTFVSlhRN2RjSGc?oc=5",
+      "en": {
+        "title": "US AIRCRAFT DESTROYS IRANIAN SEA DRONE ATTEMPTING TO LAY MINES IN STRAIT OF HORMUZ",
+        "summary": "US Aircraft Destroys Iranian Sea Drone Attempting To Lay Mines In Strait Of Hormuz. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "মার্কিন বিমান হরমুজ প্রণালীতে মাইন বিছিয়ে ইরানের সাগর ড্রোন ধ্বংস করেছে",
+        "summary": "মার্কিন বিমান হরমুজ প্রণালীতে মাইন বিছিয়ে ইরানের সাগর ড্রোন ধ্বংস করেছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "5a378c2d8459c4d35f457d85d4e184c4",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQelU1NzJvUXlyYW95ZXhzaDlkaTRTeEVyekdjUG01YWRTMUxaTDBqUlNRNW9TcmZTZE1wcjFucmJGbTJLZl96cmxmeVdLYjMyRmpPMjdWZ1N6azRNM0xBc05WUUVKS2lJTFFoV2R1Um9DU1ZlWlprQzFHZkd3Y2RXcDdmd2ZsTXhobTh5UjNzcEdzcXd2Q2kwOGU1R2lZNmozZ0N5VXZabUtOcm9lWUV1azE4dzk0Ymppc1hMZjZVSnpIMURKRUI1VGlwYldRQQ?oc=5",
+      "en": {
+        "title": "US MILITARY SAYS IT DESTROYED IRANIAN DRONE BOAT TRYING TO LAY MINES IN STRAIT OF HORMUZ - ANADOLU AJANSI",
+        "summary": "US military says it destroyed Iranian drone boat trying to lay mines in Strait of Hormuz - Anadolu Ajansı. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "মার্কিন সামরিক বাহিনী বলেছে যে তারা হরমুজ প্রণালী - আনাদোলু আজানসিতে মাইন রাখার চেষ্টা করে ইরানি ড্রোন বোট ধ্বংস করেছে",
+        "summary": "মার্কিন সামরিক বাহিনী বলেছে যে তারা হরমুজ প্রণালী - আনাদোলু আজানসিতে মাইন রাখার চেষ্টা করছিল ইরানি ড্রোন বোট ধ্বংস করেছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "009667503ae4e4d9b426dbe713e12b91",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNlhNazFVb1hIcFVyaXdEVGo4WlZkSjNnYzZXbUtmNE9Rd2ZGdzdyTHVjSFhVcE1ZcEowdlI2TUFMaGZhMWJPcFdSdUItZFJ3Z0x5bkgtbmcwOEVEUWRSZFotUUtXVTNZVzl0a2Q4Vl8zNnRLVl94OGJwcnZZbkpYVVdfRU1Pa2ttM1lWMGlSZmV0S1Jub1p4c0VvbXlfYlA1OE44dGZHMmZRYU9qUVZyZmg3QXHSAboBQVVfeXFMUEN2bkV0WXh4Z1ZpRG5qX1RTeHQ1TEdEd25tcXZOanRqZ3JjUy01S3ZZNmMwa3FzZk1QYzJlVERlM0RXZXdzM0Z6ekFZTnZIVEkyV2o5X29naEpVbE5tZ08ySzNCZEJlQldnZmdqRk1HMTk1WHZId3RFX1lWRXNKcmJDZ1hwQzZSNERkQkZPb1hWVnZyS3k2Y2JMUnN5UElmZmdHa2dtSDhuZXVRck5oSG9vMENfSjdyS2pB?oc=5",
+      "en": {
+        "title": "US FORCES DESTROY IRANIAN SEA DRONE ATTEMPTING TO LAY MINES IN STRAIT OF HORMUZ, MILITARY SAYS",
+        "summary": "US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "মার্কিন বাহিনী হরমুজ প্রণালীতে মাইন বিছানোর চেষ্টা করে ইরানের সামুদ্রিক ড্রোন ধ্বংস করেছে, সামরিক বাহিনী বলছে",
+        "summary": "মার্কিন বাহিনী হরমুজ প্রণালীতে মাইন বিছানোর চেষ্টা করে ইরানের সামুদ্রিক ড্রোন ধ্বংস করেছে, সামরিক বাহিনী বলছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "1642515676ec4269c32f63e49b05d7f3",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+      "en": {
+        "title": "UKRAINE CURBING OF NEWS REPORTS ON RUSSIAN STRIKES CRITICISED BY PRESS FREEDOM GROUP",
+        "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "প্রেস ফ্রিডম গ্রুপ দ্বারা সমালোচিত রাশিয়ান স্ট্রাইক সম্পর্কিত সংবাদ প্রতিবেদনের উপর ইউক্রেন নিয়ন্ত্রণ",
+        "summary": "সমালোচকরা বলছেন, সমালোচনামূলক অবকাঠামোতে হামলার প্রভাব সম্পর্কে প্রতিবেদন নিষিদ্ধ করা কার্যকর হওয়ার সম্ভাবনা কম ছিল।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "ef417b8c357b36b48787968e2efb3c22",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEVvNDNvcFFHVm5OU05jYUZXc2tfaHZGT0xhRnA5OWxSLUdHLXJ1dGFPcXhlRElTdEMxb0VXRzg3WEpHdmVvQzMwMVZYaFVmMkFPb1otWklTbEN0ZlhwdTctTy1sZi1jLU1iNHRvSmNHSnhuRzBxUV85NE9UdE94YzhpVm1KOW9hRzlNMG1jVFZHdw?oc=5",
+      "en": {
+        "title": "COULD LSU REALLY GET KICKED OUT OF THE SEC? EVERYTHING YOU NEED TO KNOW",
+        "summary": "Could LSU really get kicked out of the SEC? Everything you need to know. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "এলএসইউ কি সত্যিই এসইসি থেকে বের হয়ে যেতে পারে? সবকিছু আপনার জানা দরকার",
+        "summary": "এলএসইউ কি সত্যিই এসইসি থেকে বের হয়ে যেতে পারে? সবকিছু আপনার জানা দরকার। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "450153041be09e36d6f059ba260787e2",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BULLISH",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3pXb3lwbm9TaG43bEszcTJFNFRLTXBqR1NOQmNJRzlSSHZvbEdibktDckJwTTU4UGN3TTFsU2ZaLS1vNmRMV0FkMFlzd185TGhnUlBBdHhONElONXFDZmtzTGhqUk5GMmY5Q3otdE1IbENwWlhXZDUzQ0dKUHFtQldWejM1TWpUTjFDMTNqWkdPYUttb1NlUmhHMUVZZkN6R0hOcFFjS3hDNE1JdHJWZ25qVFZ1VU1W?oc=5",
+      "en": {
+        "title": "SUMMIT SHARES RISE 70% AS IVONESCIMAB BEATS KEYTRUDA IN LUNG CANCER SURVIVAL",
+        "summary": "Summit shares rise 70% as ivonescimab beats Keytruda in lung cancer survival. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Positive momentum catalyst for $MACRO; monitor breakout volume and long positioning."
+      },
+      "bn": {
+        "title": "ফুসফুসের ক্যান্সারে বেঁচে থাকার ক্ষেত্রে ivonescimab Keytruda কে হারানোয় সামিট শেয়ার 70% বেড়েছে",
+        "summary": "ফুসফুসের ক্যান্সারে বেঁচে থাকার ক্ষেত্রে ivonescimab Keytruda কে হারানোয় সামিট শেয়ার 70% বেড়েছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-এর জন্য ইতিবাচক গতির অনুঘটক; ব্রেকআউট ভলিউম এবং দীর্ঘ অবস্থান নিরীক্ষণ।"
+      }
+    },
+    {
+      "id": "f3f973cd09277009c792d501aa7b0a82",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "15:47 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdEpMUzJEWHc5MnVjY003VHN1MU9qSW5OSkpkcS1nMHpGdExrOTVkQ3V5cTdNMFd5MnBqMk9oSllCYlhsQnBkWUhZejZ3S1VZVUZIOElpSXZfZ0o2VVk0dXV5UE9HYWFVc3ZmUk5VNmZYdEZYVXlCVVdDeEdieFJBU2R2bkZiZXdPekY2dFYwQWJQckF6S1h6OFJSZHpCZw?oc=5",
+      "en": {
+        "title": "EDGAR FILING DOCUMENTS FOR 0002066578-26-004389",
+        "summary": "EDGAR Filing Documents for 0002066578-26-004389. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "0002066578-26-004389-এর জন্য EDGAR ফাইলিং নথি",
+        "summary": "0002066578-26-004389-এর জন্য EDGAR ফাইলিং নথি। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
     {
       "id": "30abfb2198be882b76631a27f9510c4c",
       "category": "stock",
@@ -2419,422 +2830,6 @@
         "title": "Gold and Silver Crash? Mark Thornton Says the Fed Will Blink",
         "summary": "Gold and Silver Crash? Mark Thornton Says the Fed Will Blink. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
         "key_point": "[$GOLD, $DXY / $SPY | IMPACT: 10/10] Downside pressure expected on $GOLD, $DXY / $SPY; watch support levels and institutional hedging flows."
-      }
-    },
-    {
-      "id": "849dd80dd0749273b754df2a0dd59d9a",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "18:53 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDFkTXhJaHlYUnB5TjBhekRaOHd2OGFIS3lNakxIQXRvQnl5T0hfaWhkQmZQbkdINldBR05teU9QMTBzVWh0Zm5pTnVQWkFXYWtONW53dUxsa3dqbzN6R1h0R3JIOGNUaDkyVjJsUzFFYjk0UXZULS04dWF0eG1rOWdYcTBsTE8zTGgydEZYQkVaX3hpX2ZrbzVpSmFqdUpn?oc=5",
-      "en": {
-        "title": "SEC FOOTBALL SCHEDULE TODAY: EVERY GAME, KICKOFF TIME AND TV CHANNEL FOR NOV. 28",
-        "summary": "SEC Football Schedule Today: Every Game, Kickoff Time and TV Channel for Nov. 28. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "SEC Football Schedule Today: Every Game, Kickoff Time and TV Channel for Nov. 28",
-        "summary": "SEC Football Schedule Today: Every Game, Kickoff Time and TV Channel for Nov. 28. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      }
-    },
-    {
-      "id": "ffba5436f2c1e5674b33e39f5cb2c946",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "18:53 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wUGV5eHVya2pJbnVNT1FlRWhRbG9YeE9TcUhsN0VjdDZjT0gtSFExenFoS0w0LTA3SmZYMkYyM1I5OFBzWVpxcTJveUxZZGhLblMxMEdOWUFMMHVER1NfbHpNMkZlUQ?oc=5",
-      "en": {
-        "title": "MCGEE ESSAY: THANK YOU SEC",
-        "summary": "McGee Essay: Thank You SEC. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "McGee Essay: Thank You SEC",
-        "summary": "McGee Essay: Thank You SEC. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      }
-    },
-    {
-      "id": "bd7097c7cf23c8b9f134292ef0c702b9",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BULLISH",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "18:53 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRW9oT0lRcms2UzJiWEtwSUtPUm1lWVZJRmtkN0xQLWZwVUFTY0pjSWpqZUhBeXMyeGkwcUxzWGVraUV0b05tblZZV2hEYl92Y3dkYkdZbkFyU0p0WHBzMlh2bkZFUW9sRkowdFl6c3F3QXRVcHViLTB0ak5VMjRSbzlqclNKdVpxTzNobDUtYmlPSXZXSTRBdw?oc=5",
-      "en": {
-        "title": "SEC CHAMPIONSHIP GAME SCENARIOS: HOW TEXAS CLINCHED A SPOT AGAINST GEORGIA",
-        "summary": "SEC Championship Game scenarios: How Texas clinched a spot against Georgia. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Positive momentum catalyst for $MACRO; monitor breakout volume and long positioning."
-      },
-      "bn": {
-        "title": "SEC Championship Game scenarios: How Texas clinched a spot against Georgia",
-        "summary": "SEC Championship Game scenarios: How Texas clinched a spot against Georgia. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Positive momentum catalyst for $MACRO; monitor breakout volume and long positioning."
-      }
-    },
-    {
-      "id": "f7efb1d2726d4232d611cd51c35861cb",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "EARNINGS INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "18:53 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWi1rZ3JXZ2pUYlMzZEg5ZDdNQTVqeWo5aHZrTkdOUS1VMGRzNjN6d0NHUlZyMWltWFoxME9JSkZJeUUwTnZ6MFpLb3pwRkItMThST2c2cXc2a2FIXzl3U21pVURvckFrUzkxSlZjZkhXNzR0TlgxcmFhanFmNjd5YWE0dkx4QlZ0LUw5Tg?oc=5",
-      "en": {
-        "title": "SALESFORCE EARNINGS: STOCK JUMPED 22.6% LAST TIME",
-        "summary": "Salesforce earnings: stock jumped 22.6% last time. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "Salesforce earnings: stock jumped 22.6% last time",
-        "summary": "Salesforce earnings: stock jumped 22.6% last time. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      }
-    },
-    {
-      "id": "eca453d7adae3e5cb6c5b3abc9e59fd4",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "18:53 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNHZ3NHR5MWhJQlpfaGxoR3BhbnItZG1PLU12MHJIQmVGa0l0T3h5aDNkcGlJT3dsa3hVem5kaTlIRy1vN2d5UmtCRWZNdW8tdldtdWZtZzg5NFhpblhRaE5BSm4tX1VsTzNxRm9IMVV4UnR4LVhuY0FyVFdGSFFSaFY5SlFZbUk?oc=5",
-      "en": {
-        "title": "UNDER SEC INVESTIGATION? UNDERSTANDING THE INVESTIGATION PROCESS AND POTENTIAL ENFORCEMENT CONSEQUENCES",
-        "summary": "Under SEC Investigation? Understanding the Investigation Process and Potential Enforcement Consequences. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "Under SEC Investigation? Understanding the Investigation Process and Potential Enforcement Consequences",
-        "summary": "Under SEC Investigation? Understanding the Investigation Process and Potential Enforcement Consequences. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      }
-    },
-    {
-      "id": "02ce2455a830a23000262343e5130a1c",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "18:53 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbmVVdXBGTnMxQ0xELWpwS3loQmRXMTR6RzNid2FUdnBxY0cxUWc2OFRuZG9pVmFFTUVpN1ZYNmtUclh2NTExd0dlbVBYdkkzOUtubnE5anhLRGFsRlR6bUFOQ3RVcVZ1NnhUMEFKR0NRUTFLeEJwZm8zMDVQYlRKSnQwb0lIQUFLeHpzdktob3hYWVQ5c1dBRnMwVEpWa1ZTcGVQbDMydHp2WjRjclltZTdiSkk0bE1mVjVkWEstYzM4TUN5WmlsaTM5ZUowVUE?oc=5",
-      "en": {
-        "title": "SEC HAS A PUNISHMENT DECISION TO MAKE AFTER FLORIDA-FLORIDA STATE GAME",
-        "summary": "SEC Has a Punishment Decision to Make After Florida-Florida State Game. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "SEC Has a Punishment Decision to Make After Florida-Florida State Game",
-        "summary": "SEC Has a Punishment Decision to Make After Florida-Florida State Game. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      }
-    },
-    {
-      "id": "0fdac62554482c433f8b6d80bd719ce1",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "CORPORATE ACTION",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$AAPL",
-        "$MSFT",
-        "$AMZN"
-      ],
-      "published_at": "11:00 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
-      "en": {
-        "title": "TECH LAYOFFS TRACKER 2026: ALL THE JOB LOSSES ACROSS DISNEY, INTEL, AMAZON, MICROSOFT, APPLE, META AND OTHERS",
-        "summary": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$AAPL, $MSFT, $AMZN | IMPACT: 10/10] Downside pressure expected on $AAPL, $MSFT, $AMZN; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "টেক ছাঁটাই ট্র্যাকার 2026: ডিজনি, ইন্টেল, অ্যামাজন, মাইক্রোসফ্ট, অ্যাপল, মেটা এবং অন্যান্য জুড়ে সমস্ত চাকরির ক্ষতি",
-        "summary": "টেক ছাঁটাই ট্র্যাকার 2026: ডিজনি, ইন্টেল, অ্যামাজন, মাইক্রোসফ্ট, অ্যাপল, মেটা এবং অন্যান্য জুড়ে সমস্ত চাকরি হারানো। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$AAPL, $MSFT, $AMZN | প্রভাব: 10/10] $AAPL, $MSFT, $AMZN-এর উপর নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "4aa68f942345c782e5a21e338a136129",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$NVDA"
-      ],
-      "published_at": "11:00 UTC",
-      "source_link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-      "en": {
-        "title": "LIESMAN: NVIDIA WHIPLASH TESTS KEVIN WARSH’S PUSH TO READ MARKET SIGNALS",
-        "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
-        "key_point": "[$NVDA | IMPACT: 10/10] Downside pressure expected on $NVDA; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "লাইজম্যান: এনভিডিয়া হুইপ্ল্যাশ বাজার সংকেত পড়ার জন্য কেভিন ওয়ার্শের চাপ পরীক্ষা করে",
-        "summary": "এই গত সপ্তাহে এনভিডিয়াকে ঘিরে চরম বাজারের গতিবিধি এবং নাটক ফেডারেল রিজার্ভ চেয়ারম্যান কেভিন ওয়ার্শের মুখোমুখি হওয়া দ্বিধাকে তুলে ধরেছে।",
-        "key_point": "[$NVDA | প্রভাব: 10/10] $NVDA-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "7422a7ed0dd4a20458f63da16dbb9445",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "11:00 UTC",
-      "source_link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-      "en": {
-        "title": "TRUMP-LINKED CRYPTO TOKEN WLFI PLUNGES 50% TO RECORD LOWS",
-        "summary": "Trump-linked crypto token WLFI plunges 50% to record lows. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "ট্রাম্প-সংযুক্ত ক্রিপ্টো টোকেন WLFI রেকর্ড নিম্নে 50% নিমজ্জিত",
-        "summary": "ট্রাম্প-সংযুক্ত ক্রিপ্টো টোকেন WLFI রেকর্ড নিম্নে 50% নিমজ্জিত। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "eb9adc95b1f351e09180101938bca63d",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "11:00 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3BxSHRSNnpLNzJYS3VxYWpjWG5qclJrTjhiZWVRa0JIU1ZidWlVZno2c2hXNUczX2dCUFJ0ZXFaOFpKYVhwb0NyZW9hd0FFOUI0NUF0TEJsQmdMYktYT0R6ZHBydTBKRXNQdWNGUTdTdXBmZXplYjg2YzBWRUZaMjNPdnl5cFhkX0lKcDFtTnJMTllUQ2V0dmtVVk5LZFBzQlZlOWdVMEw?oc=5",
-      "en": {
-        "title": "NINE MONTHS INTO IRAN WAR, WHY US HORMUZ INSURANCE PLAN IS STILL IDLE - AL-MONITOR",
-        "summary": "Nine months into Iran war, why US Hormuz insurance plan is still idle - Al-Monitor. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "ইরান যুদ্ধের নয় মাস, কেন মার্কিন হরমুজ বীমা পরিকল্পনা এখনও নিষ্ক্রিয় - আল-মনিটর",
-        "summary": "ইরান যুদ্ধের নয় মাস, কেন মার্কিন হরমুজ বীমা পরিকল্পনা এখনও নিষ্ক্রিয় - আল-মনিটর। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "e2f15e886e79ac7f1b50be323a416ee4",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "SECURITY ALERT",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "11:00 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZklLVFZBSlJHNmxIUENOQ0xJVEd6SUltOTFVWFJUSzMtRkEtQ3dOSDFodlVJTjhiTFJ5aDdpcTBSQXUycFhrcUZqTFVOUUllTE5fdEZqNVEyc1gxZU1Dc2N2cllFdFVYekxVWnRqUHRPZmZxU1U5OU1CLXRnblllUjctSjFyRmRYdVMtRFVCVjV2dG8wSmVLME9pX3JoWGxtZDVjRVRXVko0NnNfSkdPOA?oc=5",
-      "en": {
-        "title": "US MILITARY DISABLES BULK CARRIER PACIFIC ARCHER TRYING TO BREACH IRAN BLOCKADE",
-        "summary": "US Military Disables Bulk Carrier Pacific Archer Trying To Breach Iran Blockade. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "মার্কিন সামরিক বাহিনী বাল্ক ক্যারিয়ার প্রশান্ত মহাসাগরীয় তীরন্দাজ ইরান অবরোধ লঙ্ঘনের চেষ্টা করে নিষ্ক্রিয় করে",
-        "summary": "মার্কিন সামরিক বাহিনী বাল্ক ক্যারিয়ার প্রশান্ত মহাসাগরীয় তীরন্দাজ ইরান অবরোধ ভঙ্গ করার চেষ্টা করে নিষ্ক্রিয় করে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "eee312a4d9c6e1ab4dd273c19c0bc09e",
-      "category": "commodities",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 10,
-      "tickers": [
-        "$SPY / $QQQ"
-      ],
-      "published_at": "11:00 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYzg5Mnh4YkZuTHppZGtxNUo4S05QYkpsbmROVFJfX21VZUlPMG5oZ29pell1ek1tU3EtLVJGZndrcnBGZkVoOG9rRUl2YmxoRVpJOUZkRFYxQ3Jhc1k3WTUxTGUxVWZsTFlDMHlsLTRudUlTV29aak43d0N3S1pZRzh4ampOdzhtVW4zVDRZeV91UGEyZGtsQkJLWXZPYnFiRi0wQXpHZ1RzcVphdVVZZ1lhelU1bG03dU42RV9SMW55VHZjcFhteVg3c3Q?oc=5",
-      "en": {
-        "title": "KINZEY CAPITAL MANAGEMENT ANNOUNCES ANALYSIS OF UK OCTOBER CPI RELEASE",
-        "summary": "Kinzey Capital Management Announces Analysis of UK October CPI Release. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$SPY / $QQQ | IMPACT: 10/10] Expect elevated two-way volatility in $SPY / $QQQ; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "কিনজে ক্যাপিটাল ম্যানেজমেন্ট ইউকে অক্টোবর সিপিআই রিলিজের বিশ্লেষণ ঘোষণা করেছে",
-        "summary": "কিনজে ক্যাপিটাল ম্যানেজমেন্ট ইউকে অক্টোবর সিপিআই রিলিজের বিশ্লেষণ ঘোষণা করেছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$SPY / $QQQ | প্রভাব: 10/10] $SPY / $QQQ-এ উচ্চতর দ্বি-মুখী অস্থিরতা আশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "7381467c9fb3c73c392eac656972ac59",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "11:00 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNU1kLVE0c3JuVWV2SFhoZDVxeC15Wl9FdUItbGxUZ2hTcEp1bDZFdVd6SktrYmJMZFM5UFlWQ3ZuTm9zTzBfZUVwV01XeVdqNGxWTkRvRkRUdWVZNm0ySEtyS3FvUl9FOTJIMHZEVDNOWnJnV19BelNSSzRnVG9POG5BUkFYMWtoTDM2QVAzX2VVWk5PZHNmM1ZLTE1JTEh1Si1VUmRGVzlPcXhCT0HSAbMBQVVfeXFMTWR3OHhOX2F0Um5hdHZ6aHBfdy1BYlZSZnZUMDVaalJpMEVRNkVobFVMTkFQTWl1dkZmNTRhZVVUdVowTjJmNl92ekdiQ0hnVktYbFhCbWdYM0VsT09ld1dzaEhGODQyXzhxM3ptYmJndXpXYWZxX3gtUFEyZy1YX3U5TDA1YmNfbXJfNGVsSFFYVkNvdHVqWmVsMWt6MTAzajQxclpqbnB4b25aQ0Y1Sk9FcFE?oc=5",
-      "en": {
-        "title": "2026 SEC CHAMPIONSHIP GAME: DATE, TIME, TV CHANNEL, HISTORY",
-        "summary": "2026 SEC Championship Game: Date, time, TV channel, history. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "2026 এসইসি চ্যাম্পিয়নশিপ গেম: তারিখ, সময়, টিভি চ্যানেল, ইতিহাস",
-        "summary": "2026 এসইসি চ্যাম্পিয়নশিপ গেম: তারিখ, সময়, টিভি চ্যানেল, ইতিহাস। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "612d0603d7db25cf2bdbfdeb5b2fd57a",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "11:00 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeUZtWmtySkM4RXU1SjBhYU1odjJaZmZ1UFRRc2dyYk1QUzUxVTA0a2s0REJTLTJXcE5tSjJvaWZvUmx0SnhTUVQ1d1pleWpmWjZEaEVOMWlIUUs1TmpIY2tURTZ5Ung4VnlsNE1RdGZoTUM2bkFoQmQ2WGxjc3NwYTBBNTQyWmZtaXZfZWdWX2Y5THRKT2V2bDdlUzNManM?oc=5",
-      "en": {
-        "title": "TEXAS IS GOING TO THE SEC TITLE GAME. TEXAS A&M IS GOING INTO A LONG, LONG OFFSEASON",
-        "summary": "Texas is going to the SEC title game. Texas A&M is going into a long, long offseason. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "এসইসি শিরোপা খেলায় যাচ্ছে টেক্সাস। টেক্সাস এএন্ডএম একটি দীর্ঘ, দীর্ঘ অফসিজনে যাচ্ছে",
-        "summary": "এসইসি শিরোপা খেলায় যাচ্ছে টেক্সাস। টেক্সাস এএন্ডএম একটি দীর্ঘ, দীর্ঘ অফসিজনে যাচ্ছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "4cce32d97f7055ac749af5559dc8e9d1",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "11:00 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVXJVemd2eFhHbnRocFJfSVpOaHRtNzRzcVlpVnBqUm9qNllLN1hvYW4yNFB0dThUODlNWE55bTVxNkkwZ25PRFh4WTBQSExDZ29VSzlrTUJnUDBvU2lrTVBvVFV5ZmdweEhxUGpGQkx2dWttdDFVMFhwOE5UV2Z3bzhKWWdtOXRBazNER0N2dDNTb1Q3Y1FJWTlVeDJvWl9CaWVLMnpZRVUzRFRScENHb2hOejBZODNM?oc=5",
-      "en": {
-        "title": "GEORGIA, TEXAS SET FOR REMATCH IN 35TH AND FINAL SEC FOOTBALL CHAMPIONSHIP GAME",
-        "summary": "Georgia, Texas set for rematch in 35th and final SEC Football Championship Game. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "জর্জিয়া, টেক্সাস 35 তম এবং শেষ এসইসি ফুটবল চ্যাম্পিয়নশিপ গেমে পুনরায় ম্যাচের জন্য প্রস্তুত",
-        "summary": "জর্জিয়া, টেক্সাস 35 তম এবং চূড়ান্ত SEC ফুটবল চ্যাম্পিয়নশিপ গেমে পুনরায় ম্যাচের জন্য প্রস্তুত। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "495775424db46cc89da9baae7f8cd787",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "11:00 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNFFNS2tPZEFCVGgyM2RFYWQ1UFloMTdZaF83d0otMDhQaDNtZUg1ZDk5YmNVN3BSekZsOHVDY2hWTERUXzNNcThIQThPajBFbmtYMzAzYlQ0bnI5R0ZqVjlaNE9XY3EwdVN6d1Blbm9oVlNVRFdqVmdwZ0RydmxRLWh2bTNmd0Z0djNqcGhsX2FaZTQ?oc=5",
-      "en": {
-        "title": "2026 SEC CHAMPIONSHIP GAME: TEXAS GETS ONE LAST SHOT AT GEORGIA IN CONTEST'S FINAL EDITION",
-        "summary": "2026 SEC Championship Game: Texas gets one last shot at Georgia in contest's final edition. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "2026 এসইসি চ্যাম্পিয়নশিপ গেম: টেক্সাস প্রতিযোগিতার চূড়ান্ত সংস্করণে জর্জিয়াতে একটি শেষ শট পেয়েছে",
-        "summary": "2026 SEC চ্যাম্পিয়নশিপ গেম: টেক্সাস প্রতিযোগিতার চূড়ান্ত সংস্করণে জর্জিয়াতে একটি শেষ শট পায়। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "c7f689c139b3a927b8367869f379fd29",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "11:00 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOENCcVFGcTRqZkk1bTl0eDBRVkRWTXBlTTFHYWtIa0RtMXJycmlWbXFVYTNKU28wMy11M1JneFFOOHR4S2E1R2hWcEhXWEFUdWRmY2h0MUUzOVdfWU05UFlQdjVYNW96TEtMNk95emczT1JpQlFtdkZyQXlSODRNUTdCVHpyMzBsQUFRYXNlajhDSEFGWGxJcUZ5TUI2MVN6enVLcS01VzB3Ykl2UjdpSGNrdlVvTmR6SEE?oc=5",
-      "en": {
-        "title": "NO. 5/6/3 CLINCHES SEC CHAMPIONSHIP BERTH WITH 16-6 WIN AT TEXAS A&M",
-        "summary": "No. 5/6/3 clinches SEC Championship berth with 16-6 win at Texas A&M. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "নং 5/6/3 টেক্সাস A&M-এ 16-6 জয়ের সাথে SEC চ্যাম্পিয়নশিপ বার্থ অর্জন করেছে",
-        "summary": "নং 5/6/3 টেক্সাস A&M-এ 16-6 জয়ের সাথে SEC চ্যাম্পিয়নশিপ বার্থ অর্জন করেছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "9e73a24b51ad47cfef0f97dd02ac26b0",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "EARNINGS INTEL",
-      "sentiment": "BULLISH",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "11:00 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV2tTMGstZ3Jfb0JTY2dnOElPaHRiUFlQUkpBcTJ4S0NXbTdIeGhOUnUtc05FM0JmcXVyZXBaYVc4YkFGbXJzQzhPdGZ1SWFDTnVXRXVIcUd0VjVaSmRCdWFtQUgtZ2tfWS1oSmstT1NkTjR0SmoyNEVDNUhLLXd4WGc2QjlRbF9OZXdwcEN3dU1YeDZ3dDdsN213?oc=5",
-      "en": {
-        "title": "APOGEE (APOG) STOCK STILL LOOKS LIKE A BARGAIN ON EARNINGS",
-        "summary": "Apogee (APOG) Stock Still Looks Like A Bargain On Earnings. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Positive momentum catalyst for $MACRO; monitor breakout volume and long positioning."
-      },
-      "bn": {
-        "title": "Apogee (APOG) স্টক এখনও আয়ের উপর একটি দর কষাকষির মত দেখাচ্ছে",
-        "summary": "Apogee (APOG) স্টক এখনও আয়ের উপর একটি দর কষাকষির মত দেখাচ্ছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-এর জন্য ইতিবাচক গতির অনুঘটক; ব্রেকআউট ভলিউম এবং দীর্ঘ অবস্থান নিরীক্ষণ।"
       }
     }
   ]
