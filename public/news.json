@@ -1,26 +1,26 @@
 {
-  "updated_at": "17 Dec 2026, 00:34 UTC",
+  "updated_at": "17 Dec 2026, 06:37 UTC",
   "total_count": 120,
   "market": [
     {
       "symbol": "BTC/USD",
-      "price": "$44,175",
-      "change": -0.97
+      "price": "$45,070",
+      "change": 1.6
     },
     {
       "symbol": "ETH/USD",
-      "price": "$1,362",
-      "change": -2.07
+      "price": "$1,404",
+      "change": 0.75
     },
     {
       "symbol": "SOL/USD",
-      "price": "$54.24",
-      "change": -1.9
+      "price": "$55.81",
+      "change": 0.8
     },
     {
       "symbol": "BNB/USD",
-      "price": "$430",
-      "change": -0.49
+      "price": "$435",
+      "change": 0.88
     },
     {
       "symbol": "S&P 500",
@@ -62,6 +62,421 @@
     }
   ],
   "articles": [
+    {
+      "id": "7b25a4ed8f233dfecc57866c505770eb",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "CORPORATE ACTION",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUVdSTmw0UGNEd0d0NXJXbElJVjJvTnhlTThzSFgzQkd4U3QxMVBETnBZTnBDUVY4MXBWZVFBUG9YS2dzam0zdWZNT1o2bmNXaDc3ZUNnZ2FuTG8ta3l6MWRLS0VqNEVGYWdYajJlMVpxazJ6YklJUDNzeW1ZUU1yT2RPZ0h5UkFZbE5YZDhlaGtBSi1fX2MtcmlqaVdzanN0dlNXUHQ5cHpJRVNLZkNBM21kVHRMM3ktWEE?oc=5",
+      "en": {
+        "title": "LAYOFFS SURFACE DEEPER CONVERSATION ABOUT FINANCES AT SHASTA HEALTH AND HUMAN SERVICES AGENCY",
+        "summary": "Layoffs surface deeper conversation about finances at Shasta Health and Human Services Agency. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "ছাঁটাই শাস্তা হেলথ অ্যান্ড হিউম্যান সার্ভিসেস এজেন্সিতে আর্থিক বিষয়ে গভীর কথোপকথনের পৃষ্ঠপোষক",
+        "summary": "ছাঁটাই শাস্তা হেলথ অ্যান্ড হিউম্যান সার্ভিসেস এজেন্সিতে আর্থিক বিষয়ে গভীর কথোপকথনের পৃষ্ঠপোষক। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "284779575bdc4f86cb0065969c477184",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "CORPORATE ACTION",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUFZLQzRva1pISFIyVENJbnYyeVlacl9kQVJlQ1g4NDM1YUxpbDB0cUlpQkRGM2UwRTVEeFlxZm1aQU1DNXhfZ01keXZ4dFc1bndmQkNhT3JXcmV6Zkp5NmhwdUtrX09ZeVgweUFVTzhXcUJiWF8wTXY5aDlZakdudUtKam5fbDZfT2laZ1RiRlMyMjRNMEdGQWdiV0d6eFpHS0VnUlZJazliamVIcjA0ZXJ3NWpReFdYZF9JUkY5SEU0OWVyZDN3b2dKaVQwOG5HcTJRWU9yUHpfSWtBc3VBenVYNTA2YW8?oc=5",
+      "en": {
+        "title": "CCRTA SAYS 90% OF WORKERS AFFECTED BY PLANNED LAYOFFS HAVE BEEN RETAINED",
+        "summary": "CCRTA says 90% of workers affected by planned layoffs have been retained. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "সিসিআরটিএ বলছে পরিকল্পিত ছাঁটাই দ্বারা প্রভাবিত 90% শ্রমিকদের ধরে রাখা হয়েছে",
+        "summary": "সিসিআরটিএ বলছে পরিকল্পিত ছাঁটাই দ্বারা প্রভাবিত 90% শ্রমিকদের ধরে রাখা হয়েছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "9e8dd1e8e7da53d2c57f8ade4dcfeef0",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BULLISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "en": {
+        "title": "'NOT CRAWL UNDER YOUR DESK' SITUATION, BUT JANUS HENDERSON INVESTORS DELIVERS BULL MARKET WARNING AS GROWTH SCARE CONCERNS CLIMB",
+        "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Positive momentum catalyst for $MACRO; monitor breakout volume and long positioning."
+      },
+      "bn": {
+        "title": "'আপনার ডেস্কের অধীনে ক্রল করবেন না' পরিস্থিতি, তবে জানুস হেন্ডারসন বিনিয়োগকারীরা ষাঁড়ের বাজারের সতর্কতা প্রদান করে কারণ বৃদ্ধির ভীতি উদ্বেগ বেড়ে যায়",
+        "summary": "জানুস হেন্ডারসন বিনিয়োগকারীদের মাইকেল কন্টোপোলোস সতর্ক করেছেন ফেডারেল রিজার্ভের জন্য একটি দ্বিধা তৈরি হতে পারে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-এর জন্য ইতিবাচক গতির অনুঘটক; ব্রেকআউট ভলিউম এবং দীর্ঘ অবস্থান নিরীক্ষণ।"
+      }
+    },
+    {
+      "id": "d54f28d7310093e2b690c18a908d1be3",
+      "category": "crypto",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$BTC"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1INHU1OWdhcXJSWW9hR21qNGVVM0tacmxkRkxGbnplMXF6T3FvczVyV2djV0NMWHlyMXkxdzFuaGJPM01hbXQydzJzOU1leEdqMUxLWFlPZ0NsSHhDenN3RDBnZjdvZHc?oc=5",
+      "en": {
+        "title": "BITCOIN PLUNGES MORE THAN 10% ON AI CRYPTOGRAPHY FEARS",
+        "summary": "Bitcoin plunges more than 10% on AI cryptography fears. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$BTC | IMPACT: 10/10] Downside pressure expected on $BTC; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "AI ক্রিপ্টোগ্রাফির ভয়ে বিটকয়েন 10% এরও বেশি নিমজ্জিত",
+        "summary": "AI ক্রিপ্টোগ্রাফির ভয়ে বিটকয়েন 10% এরও বেশি নিমজ্জিত। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$BTC | প্রভাব: 10/10] $BTC-এর উপর নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "ae1d62252048b54325534dd394a0ccae",
+      "category": "commodities",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWUZmTTFWUG1hN2NaMUdLcHhubXFfdjBhQWU2MVpBNHVBTldyMUFCNWF1bFVWN1N3eVB1eUVpX2oydWF5SnJTV3FJdDMzNWU3dWI5b1QtYm1DVXV4NzV0QnB2d1I4M2hBSm01Mnp4MTkwRS0tNmdjLUhVa2J2b2xod3dodDBIQm5vZmMwcVpfblVLSnFKZ2FkTXRjRTNPTWpnU1VrVW5BeVlWUWtzSUpfbXVqVkJYWmszUUpXRG1pUjh5TmtrMXhRV3l3VkdmcVE4WUdaZDBR?oc=5",
+      "en": {
+        "title": "CLEVELAND FEDERAL RESERVE BANK'S HAMMACK SIGNALS MORE RATE HIKES AS INFLATION REMAINS STUBBORN",
+        "summary": "Cleveland Federal Reserve Bank's Hammack signals more rate hikes as inflation remains stubborn. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "ক্লিভল্যান্ড ফেডারেল রিজার্ভ ব্যাঙ্কের হ্যাম্যাক আরও হার বৃদ্ধির ইঙ্গিত দেয় কারণ মুদ্রাস্ফীতি অনড় থাকে",
+        "summary": "ক্লিভল্যান্ড ফেডারেল রিজার্ভ ব্যাঙ্কের হ্যাম্যাক আরও হার বৃদ্ধির ইঙ্গিত দেয় কারণ মুদ্রাস্ফীতি অনড় থাকে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "79fd199761e534f383911bec7836d5b2",
+      "category": "commodities",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUnhacHVrVllydDFHMFVhdUp5SmU0ai1vNmkxTEo3TllYMlpwMkRqMlV1UEtxeTRwQ3k4YUtubktsYWpXQUoyN1lYa0lGQV9nQkJDdDlXVmlBcXcxTi1RVy16ZE5uSUFzYmRCXzMtaks4Vm9iWUw2ZmpienNFdzZScXQxVjZidTNJc3lBb3dhVVIwN2tYN1k0dXBPeHBBYkRwTWpYVEtGcndTNVVCSzBxSTVzVnQxN1pRTm0zU1V4TFlfQQ?oc=5",
+      "en": {
+        "title": "BANK OF ENGLAND LIKELY TO RAISE INTEREST RATES DESPITE STEADIER INFLATION",
+        "summary": "Bank of England likely to raise interest rates despite steadier inflation. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "ব্যাংক অফ ইংল্যান্ড স্থির মুদ্রাস্ফীতি সত্ত্বেও সুদের হার বাড়াতে পারে",
+        "summary": "ব্যাংক অফ ইংল্যান্ড স্থির মুদ্রাস্ফীতি সত্ত্বেও সুদের হার বাড়াতে পারে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "01315a2c02cfab871a077b81f62908db",
+      "category": "commodities",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BULLISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUUFUd1g2Z1NrUUVJX01EY3ZMUG50OWltNHY2dXlGaHZNbmY5RUdGVW02RktpQnA5aE5DVXlQLWlzUnlLeU5QUFZ6QjBEMUtvN3hod3JjYUhJNXNLanhkMjFZaHhpaUZONC1oMjJVa1dKSGpjTmwzZjM4cVFYTUJRVDhEWGJBNUdhcnc4LWxBbkxEV0RpVy10bVZyR1c4UV9ka0N6bFJnZHV1VnNLVHZKcXZ2UmdXYU5aaUZVNW5lZ0pKR3l5bUgyZVNZdUVUVG1pVGZUR1VVOXoxT0XSAeABQVVfeXFMT3J2ZmhtUmNNZWNkY2lnY1F3S3ZlM1FVMW9XZzhLZ3pGekpKeDduS0owNF9nWlFkQlJPcEJ0QlFRSVp6cndXR08zd3A1cnlfaFZzQ1Y4MnB0bTJXdDRYM3l0a3VhR1F6eXBZR0pnbHBYQ18yN2QwYkprTjhCUlpxUUU1TTNrSzNJOGJtbnRXbEx2dWczMkhKamo5WThNRFZvUXZGaHlVNnVjVXJfYkN3TjlLWURwdllwbGxQanlYUG83TW0tWV9yaXdhX2NTcS1OYnM3dDF3YkQ2M29LUUhCUUI?oc=5",
+      "en": {
+        "title": "INDIA BONDS SLIP AS BRENT SURGES 5.5% IN TWO SESSIONS, FANS INFLATION WORRIES",
+        "summary": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Positive momentum catalyst for $MACRO; monitor breakout volume and long positioning."
+      },
+      "bn": {
+        "title": "দুই সেশনে ব্রেন্ট 5.5% বেড়ে যাওয়ায় ভারত বন্ড স্লিপ, ভক্তদের মুদ্রাস্ফীতি উদ্বেগ",
+        "summary": "দুই সেশনে ব্রেন্ট 5.5% বেড়ে যাওয়ায় ভারত বন্ড স্লিপ, ভক্তদের মুদ্রাস্ফীতি উদ্বেগ। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-এর জন্য ইতিবাচক গতির অনুঘটক; ব্রেকআউট ভলিউম এবং দীর্ঘ অবস্থান নিরীক্ষণ।"
+      }
+    },
+    {
+      "id": "0840d2446f47874f92d074285e593378",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON0Y4OUVWa0Y0YlRQdkpFWkFKVGs3M1MwOTNJbVgxQ1k4TUNZRWEwYmhrSXpheWtUcmxXR0tDeHE4dk1qcUJNQUdTYWRiVWxEeVNSUnc1NW1wRWRRUThrSXl4RndPdVdZTFVpMkhGeUxYay0yX3I2XzJnZ0lMQVFmR3lqY3N6anhWZ3BMWXU3SmJHZnFrMWQwQkhPQnRCdG1Fa0RtY3R0aEpnU094RG1EMWFibm5lanJBblZGa3o4cGc5V3paeTQzS1hMUkdHMUV6RVJPMXgxSnlXbG1DYUFuR25sTQ?oc=5",
+      "en": {
+        "title": "LONG ROAD TO KENSINGTON CORRIDOR TRUST’S BIGGEST ACQUISITION MAKES THE CASE FOR STREAMLINED FINANCING FOR COMMUNITY OWNERSHIP",
+        "summary": "Long road to Kensington Corridor Trust’s biggest acquisition makes the case for streamlined financing for community ownership. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "কেনসিংটন করিডোর ট্রাস্টের সবচেয়ে বড় অধিগ্রহণের দীর্ঘ রাস্তাটি সম্প্রদায়ের মালিকানার জন্য সুবিন্যস্ত অর্থায়নের জন্য কেস তৈরি করে",
+        "summary": "কেনসিংটন করিডোর ট্রাস্টের সবচেয়ে বড় অধিগ্রহণের দীর্ঘ পথটি সম্প্রদায়ের মালিকানার জন্য সুবিন্যস্ত অর্থায়নের ক্ষেত্রে কেস তৈরি করে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "fb98e84e19f73edaf454718158788f73",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$JPM"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "en": {
+        "title": "PIRRO SLAMS JPMORGAN CHASE, CAPITAL ONE FOR DEBANKING TRUMP BUT SAYS NO LAWS WERE BROKEN",
+        "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+        "key_point": "[$JPM | IMPACT: 9/10] Expect elevated two-way volatility in $JPM; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "পিরো জেপি মরগান চেজ, ক্যাপিটাল ওয়ান ট্রাম্পকে ডিব্যাঙ্ক করার জন্য নিন্দা করেছেন কিন্তু বলেছেন যে কোনও আইন ভাঙা হয়নি",
+        "summary": "মার্কিন অ্যাটর্নি জেনাইন পিরো জেপি মরগান চেজ এবং ক্যাপিটাল ওয়ানকে রাজনৈতিক ও ধর্মীয় বিশ্বাসের কারণে ট্রাম্প এবং অন্যান্য গ্রাহকদের ডিব্যাঙ্কিং করার জন্য অভিযুক্ত করেছেন।",
+        "key_point": "[$JPM | প্রভাব: 9/10] $JPM-এ উচ্চতর দ্বি-মুখী অস্থিরতা আশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "07469daf32374de3310f53b3f962343c",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "en": {
+        "title": "CHINA'S ECONOMY SHOWS CONTINUED WEAKNESS IN NOVEMBER AS KEY ECONOMIC INDICATORS DISAPPOINT",
+        "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "চীনের অর্থনীতি নভেম্বরে অব্যাহত দুর্বলতা দেখায় কারণ মূল অর্থনৈতিক সূচকগুলি হতাশাজনক",
+        "summary": "চীনের বিনিয়োগের মন্দা নভেম্বরে অব্যাহত ছিল, প্রধান অর্থনৈতিক সূচকগুলি বিশ্বের দ্বিতীয় বৃহত্তম অর্থনীতিতে প্রত্যাশার চেয়ে খারাপ ছিল।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "29009aee7385fed191f5a48b8ca05abf",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "en": {
+        "title": "'NOT A GLASS-HALF-EMPTY MARKET': PIMCO SEES FIXED INCOME ETFS AS KEY TOOL FOR FIGHTING VOLATILITY",
+        "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "'একটি গ্লাস-অর্ধ-খালি বাজার নয়': পিমকো স্থির আয় ইটিএফগুলিকে অস্থিরতার বিরুদ্ধে লড়াইয়ের মূল হাতিয়ার হিসাবে দেখে",
+        "summary": "পিমকোর জেরোম স্নাইডারের মতে, উচ্চ-ফলন স্থির আয় এক্সচেঞ্জ-ট্রেডেড ফান্ড হল বিনিয়োগকারীদের অশান্ত স্টক মার্কেটে নেভিগেট করার একটি কৌশলগত উপায়৷",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "11da710a76386e9e2c5400f143d8933f",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "en": {
+        "title": "MY SON WILL RECEIVE A $300,000 SETTLEMENT FROM A LAWSUIT. HOW DO WE PROTECT IT FROM THE IRS?",
+        "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+        "key_point": "[$MACRO | IMPACT: 9/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "আমার ছেলে একটি মামলা থেকে $300,000 নিষ্পত্তি পাবে। কিভাবে আমরা এটি আইআরএস থেকে রক্ষা করব?",
+        "summary": "\"তিনি বর্তমানে ভাড়া নেন এবং $30,000 দেনা আছে, যা তার বয়সী কারো জন্য অস্বাভাবিক নয়।\"",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "558dd0e2a3df342752f5ee86f25cdb4e",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+      "en": {
+        "title": "SALESFORCE’S STOCK COULD TRAIL ITS RIVALS AS AI WORRIES TURN INTO FINANCIAL REALITY, ANALYST WARNS",
+        "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "এআই উদ্বেগগুলি আর্থিক বাস্তবতায় পরিণত হওয়ায় সেলসফোর্সের স্টক তার প্রতিদ্বন্দ্বীদের পিছনে ফেলতে পারে, বিশ্লেষক সতর্ক করেছেন",
+        "summary": "একজন বিশ্লেষক উদ্বিগ্ন যে আইটি টিমগুলি সেলসফোর্স থেকে বাজেট ডলার দূরে সরিয়ে নিতে পারে কারণ তারা এআই বিনিয়োগে তহবিল জোগায় এবং ক্রমবর্ধমান সাইবার নিরাপত্তা চাহিদা মেটাতে চায়।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "674651146d20f77034a9d8b34e64eec4",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "EARNINGS INTEL",
+      "sentiment": "BULLISH",
+      "impact_score": 9,
+      "tickers": [
+        "$SPY"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+      "en": {
+        "title": "MICRON’S EARNINGS REPORT IS EXPECTED TO SHOW MAJOR GROWTH — BUT WALL STREET IS JITTERY",
+        "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
+        "key_point": "[$SPY | IMPACT: 9/10] Positive momentum catalyst for $SPY; monitor breakout volume and long positioning."
+      },
+      "bn": {
+        "title": "মাইক্রনের আয়ের প্রতিবেদনে বড় প্রবৃদ্ধি দেখাবে বলে আশা করা হচ্ছে — কিন্তু ওয়াল স্ট্রিট অস্থির",
+        "summary": "মাইক্রোন বিনিয়োগকারীরা এই ত্রৈমাসিকটি নিকটবর্তী মেয়াদের বাইরে প্রসারিত স্থায়িত্বের লক্ষণগুলির জন্য অতীতের দিকে তাকিয়ে থাকবে।",
+        "key_point": "[$SPY | প্রভাব: 9/10] $SPY-এর জন্য ইতিবাচক গতির অনুঘটক; ব্রেকআউট ভলিউম এবং দীর্ঘ অবস্থান নিরীক্ষণ।"
+      }
+    },
+    {
+      "id": "e176b48bf2db28e44eb2092736fd1eed",
+      "category": "crypto",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$BTC",
+        "$XRP"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUzdtVHFTYUNXdHBpdENIaEwzTVpnUXBpUmpMcDJ2T0JDb3RMU1VYelBtUFNJWWlUdXV5OHhZQl9feGppbHhWODR5OWljcEE1UTZ4QWd2LWNQUGtDUEw2SEpRQWpJc3FMSGVqTGtZeXNpWnczdlI3MFA0VE01dFBoOUg4TWZaQ0todlpaTzdXNkNhTi1mRjlaclktS01hbVY2TlM0d2RXbEVPZjkwU0U0Ni1PTWUxUE94alhtR0FEQnZsd0R0ZklNZQ?oc=5",
+      "en": {
+        "title": "BITCOIN ETF INVESTORS ARE PULLING OUT. ARE XRP INVESTORS DOING THE SAME? - 24/7 WALL ST.",
+        "summary": "Bitcoin ETF Investors Are Pulling Out. Are XRP Investors Doing the Same? - 24/7 Wall St.. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$BTC, $XRP | IMPACT: 9/10] Expect elevated two-way volatility in $BTC, $XRP; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "বিটকয়েন ইটিএফ বিনিয়োগকারীরা টানছে। XRP বিনিয়োগকারীরা কি একই কাজ করছেন? - 24/7 ওয়াল সেন্ট।",
+        "summary": "বিটকয়েন ইটিএফ বিনিয়োগকারীরা টানছে। XRP বিনিয়োগকারীরা কি একই কাজ করছেন? - 24/7 ওয়াল সেন্ট. প্রাতিষ্ঠানিক ডেস্ক এই উন্নয়ন অনুসরণ করে অর্ডার বুকের তারল্য এবং সেক্টর পজিশনিং পর্যবেক্ষণ করছে।",
+        "key_point": "[$BTC, $XRP | প্রভাব: 9/10] $BTC, $XRP-এ উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "81bcd9a65064913229f9cd5d1ba1e5b1",
+      "category": "crypto",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$BTC"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44cjg3RHlQcTNzYThOMlpwX0NPdHBWZi1OR0JpU094cU5TNVc3WVBoalNZekV6bzM2MDU3a2Z4SzkyV3ZZWGFjQk8xeWhsZHJzd1YxYUdZa0dNTnJFUTRsOEJXdTBCcFM2YnNvdU5tTjJIUQ?oc=5",
+      "en": {
+        "title": "BITCOIN PRICE REBOUNDS ABOVE $45K AS ETF OUTFLOWS TOP $1 BILLION: IS $40K NEXT?",
+        "summary": "Bitcoin price rebounds above $45K as ETF outflows top $1 billion: Is $40K next?. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$BTC | IMPACT: 9/10] Expect elevated two-way volatility in $BTC; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "বিটকয়েনের দাম $45K এর উপরে বেড়েছে কারণ ETF 1 বিলিয়ন ডলারের উপরে প্রবাহিত হয়েছে: $40K এর পরের কি?",
+        "summary": "বিটকয়েনের দাম $45K এর উপরে বেড়েছে কারণ ETF 1 বিলিয়ন ডলারের উপরে প্রবাহিত হয়েছে: পরবর্তী $40K? প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$BTC | প্রভাব: 9/10] $BTC-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "4092f2878567bbc9ff0af87237e56291",
+      "category": "crypto",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "en": {
+        "title": "SEC STAFF SAYS CERTAIN DEFI LENDING ACTIVITIES DON’T REQUIRE REGISTRATION",
+        "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "এসইসি কর্মীরা বলছেন যে নির্দিষ্ট ডিফাই ঋণ কার্যক্রমের নিবন্ধনের প্রয়োজন নেই",
+        "summary": "বিকেন্দ্রীভূত ঋণ প্রোটোকলের মোট মূল্য প্রায় $37 বিলিয়ন লক করা হয়েছে, যেখানে Aave এবং Morpho বাজারের অর্ধেকেরও বেশি।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "e7960852ca0e901675af44a11e88c4a2",
+      "category": "crypto",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "06:37 UTC",
+      "source_link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "en": {
+        "title": "ROBINHOOD JOINS CRYPTO FIRMS SEEKING US NATIONAL BANK CHARTERS",
+        "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "রবিনহুড মার্কিন জাতীয় ব্যাঙ্ক চার্টার খুঁজতে ক্রিপ্টো সংস্থাগুলিতে যোগদান করে৷",
+        "summary": "সাম্প্রতিক সপ্তাহগুলিতে রবিনহুড ক্রিপ্টো এক্সচেঞ্জ ওকেএক্স এবং পেমেন্ট ফার্ম মুনপেকে অনুসরণ করে একটি জাতীয় ট্রাস্ট ব্যাঙ্ক চার্টার খোঁজার জন্য।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
     {
       "id": "e23b07f659b061f53e3d6c447132a8b6",
       "category": "stock",
@@ -2411,426 +2826,6 @@
         "title": "হরমুজ প্রণালীতে পাঁচটি ট্যাঙ্কারে মাইন আঘাত হেনেছে বলে ইরানের দাবির পর যুক্তরাষ্ট্র কোনো জাহাজ আঘাতের কথা অস্বীকার করেছে।",
         "summary": "ইরানের দাবি, হরমুজ প্রণালীতে পাঁচটি ট্যাঙ্কারে মাইন আঘাত হানার পর যুক্তরাষ্ট্র কোনো জাহাজে আঘাতের কথা অস্বীকার করেছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
         "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা আশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "2f02a919706afcab9c9eb4f21ca125ba",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "04:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZ053Q1dfdDJoMEtUdk1WMDFnM0hHbjgtQU1zNERyTVI5aWZ4NWlrOWJOVWZZXzc3eHdBVUR1YUM0c0FEOV9jamhoMzZTcldoYzRVcEtQenFsb0VseG1wTS1NMlpVYWF3ZFdaYXRWeXFjd2xzLVN3T05fZUktNVd5aHlFUjAtc0hxR1VrMlhUcVpxREFIZDJ6NXZaUmhzSEVoMmpLSFdIVXZPTnZhZ2d0bTMzX0dDQnlBSDFCcTd2WUhrZkVDa0Z3U3hXNFlCdmJZUzlGTURMRVZDUjFlMU1Na0ZJbEsyLUtTemszeTdqZHktWEphNEJB?oc=5",
-      "en": {
-        "title": "CENTCOM REPORTS NO VESSELS HIT BY SEA MINES DURING INTERNATIONAL PASSAGE THROUGH STRAIT OF HORMUZ",
-        "summary": "CENTCOM reports no vessels hit by sea mines during international passage through Strait of Hormuz. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "সেন্টকম রিপোর্ট করেছে যে হরমুজ প্রণালী দিয়ে আন্তর্জাতিক পথ চলার সময় সমুদ্রের মাইন দ্বারা কোন জাহাজ আঘাত করেনি",
-        "summary": "সেন্টকম রিপোর্ট করেছে যে হরমুজ প্রণালী দিয়ে আন্তর্জাতিক পথ চলার সময় সামুদ্রিক মাইন দ্বারা কোন জাহাজ আঘাত পায়নি। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা আশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "63c77a7d767d88e418888eb4ce304f91",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "04:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpQzh0bTFncGFIcTgwa1QwT3EyNjcyTjdtUVpqNk9WbUF5dmZpREM5dFYtQ3Jicjdzb2NlM1k1NTBzdGNJNW5sOVV5c1EzMkZTOUE?oc=5",
-      "en": {
-        "title": "HORMUZ TENSIONS MOUNT AS REGIONAL POWERS PUSH FOR US-IRAN DE-ESCALATION",
-        "summary": "Hormuz tensions mount as regional powers push for US-Iran de-escalation. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "আঞ্চলিক শক্তিগুলো যুক্তরাষ্ট্র-ইরান ডি-এস্কেলেশনের জন্য চাপ দেওয়ায় হরমুজ উত্তেজনা বেড়েই চলেছে",
-        "summary": "আঞ্চলিক শক্তিগুলো যুক্তরাষ্ট্র-ইরান ডি-এস্কেলেশনের জন্য চাপ দেওয়ায় হরমুজ উত্তেজনা বেড়েই চলেছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "71904b12fd3ac357e289fcef2cb40baf",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "04:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYVJtYkg4MnlUbkRvNFJSMUtselY3aWhYRjhLMlk2WEI2Tjh6SmlyQWxiaV9wejFlQlF4Mm5yMUhUYWxZTmZoSXFuWndlLTZrME5GSGcwRmpsbUVScDFQeFZ5bVc1XzYzTm8wX1A3a0xhTFljQnNhT3Y0WW9yeVlVZ1U5Vno4MTZ6N2o3LTZLbkZwcTBKN3J1d1A4RXRIV1VjVWdqVU9FLWo2VmN0NWgwTHM5dENuVkpIdTJ5RTVIcELSAdMBQVVfeXFMUEtqQkY5Y2lNUUlIc3JfalpUQ3UtUldGOV8zX3VBQjQ0OEFuQ3U0SnhCM0xxVG5xZURvdzZwYkwzSlVHeVlOMmJaelpMTVB0MV9rYkx5al96T2VSSUstSjVCN1N6UWxaWVJNQUFhSVpITXhVeF85U29sNzdtaU5zbUNwdHpaM2R2UldFRWlVa2E1WTNDT2xaTVJaTnBJa1JOYXF5SllGT2pkdkdGWGFTdjBiaEdQWGhWUlM5SE1IUDczOFJHQldXQjN5OXQ2dmlVdV9Naw?oc=5",
-      "en": {
-        "title": "FACT CHECK: IRAN REPORTS FIVE TANKERS HIT MINES IN HORMUZ; US DISPUTES IRGC CLAIM",
-        "summary": "Fact check: Iran reports five tankers hit mines in Hormuz; US disputes IRGC claim. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "সত্যতা যাচাই: ইরান হরমুজে পাঁচটি ট্যাঙ্কার মাইনে আঘাত করেছে বলে জানিয়েছে; মার্কিন আইআরজিসি দাবির বিরোধিতা করেছে",
-        "summary": "সত্যতা যাচাই: ইরান হরমুজে পাঁচটি ট্যাঙ্কার মাইনে আঘাত করেছে বলে জানিয়েছে; মার্কিন আইআরজিসি দাবির বিরোধিতা করেছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা আশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "cf46d193bfbcf9bfdd1b433975eee581",
-      "category": "commodities",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$WTI"
-      ],
-      "published_at": "04:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYXE0WEgyN29wa2gzMlE1d2ZiLXgxWmJCb3c1Q3lCYzNNOU4xakczNERWMlBEaHgtdWpPYXlzNmFFWFVrZzZrdzZ1LWtsVElTVkNLdjZOeHpBVXVTYzFtZ2xKMldHNjhkMFhGcWNjUWRKaTVabE1KMTJHLVBLamo3MHctVWpDRE4xQ29Bak80blJ6Y0dnTzZqeHRoelZ4RWNUU3ZNRjlid2JCaWpWaWNkVnc2ME1WbUdsVTJ1N0x6amhRdU5janRLMW1CYkNpTURlbFRFUHFnNXJ4ZTh6VlhtNUJQdW5TSzdGS2tPWm8xWXNUaUxI?oc=5",
-      "en": {
-        "title": "BRENT CRUDE PLUNGES 6% AS EASING GEOPOLITICAL TENSIONS OFFER RELIEF FOR AUSTRALIAN INFLATION",
-        "summary": "Brent crude plunges 6% as easing geopolitical tensions offer relief for Australian inflation. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$WTI | IMPACT: 10/10] Downside pressure expected on $WTI; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "অস্ট্রেলিয়ান মুদ্রাস্ফীতির জন্য ভূ-রাজনৈতিক উত্তেজনা কমানোর কারণে ব্রেন্ট ক্রুড 6% কমেছে",
-        "summary": "অস্ট্রেলিয়ান মুদ্রাস্ফীতির জন্য ভূ-রাজনৈতিক উত্তেজনা কমানোর ফলে ব্রেন্ট ক্রুডের দাম 6% কমেছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$WTI | ইমপ্যাক্ট: 10/10] $WTI-তে প্রত্যাশিত নিম্নচাপ; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "ef1df50901d180a96f60ab3fbe837e99",
-      "category": "commodities",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$GOLD",
-        "$SPY / $QQQ"
-      ],
-      "published_at": "04:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOE83ZEU5a3Z3dEJjaHpIbW1md3pDT3dBZDZ5OWhPaW5PQ1NHTmc5enMzOXk2WkJRR2MzZkdsOXprczdUbjhMR3RZaV9EQ2hsaGVUWW1zcWcxYjBRb2lncGYtWFEyaG9NeVB0dGxSQXVlSmg2SDJRaklWQk1ta2E3cElEdmEzQkhTS3FvREF5WnIxWVk0SFNYYWNFLTRsZHJfdDNwbG5heVhGN3gtTnhNdEFPRnRvYzRPMmV4SjBINWFoeEtyVG9tbDRWV0k0bVU?oc=5",
-      "en": {
-        "title": "GOLD PRICE FORECAST: PPI INFLATION WILL TEST XAU/USD RECOVERY TOWARDS $4,000 AFTER CPI SELLOFF",
-        "summary": "Gold Price Forecast: PPI Inflation Will Test XAU/USD Recovery Towards $4,000 after CPI Selloff. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$GOLD, $SPY / $QQQ | IMPACT: 10/10] Downside pressure expected on $GOLD, $SPY / $QQQ; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "সোনার দামের পূর্বাভাস: PPI মুদ্রাস্ফীতি CPI সেল অফের পর XAU/USD পুনরুদ্ধারের পরীক্ষা করবে $4,000",
-        "summary": "সোনার মূল্যের পূর্বাভাস: PPI মুদ্রাস্ফীতি CPI সেলফের পর XAU/USD পুনরুদ্ধার $4,000-এর দিকে পরীক্ষা করবে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$GOLD, $SPY / $QQQ | প্রভাব: 10/10] $GOLD, $SPY / $QQQ-এর উপর নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "1f39a952e148ae38fc0ca493f57be77c",
-      "category": "commodities",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 10,
-      "tickers": [
-        "$GOLD",
-        "$SPY / $QQQ"
-      ],
-      "published_at": "04:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOdUxjeU83d09UWmZTdU5EVkp1X2lBOVhLWHFDOE9sbVowSkxFR1UzcTJFN0lQQzFyenY3Y2hWVE5tR1hxTGpaTFJvOFpwNEF5VzBfazQzdXUxUk0tRF9RZWxWNkNSVjRXbm14SGw0X21BTXJQUzRLWThWRlVVbnRCTUtXeWdhQWl3MFZPMkw4Uld2VnFDaFM2emNVNXl1RXpxUXZoUTNLNjNya09mSmxoY1dPV1F0SnBrelk5WTVOOFM3MGh6VnlyclFYanJ1NVkzbmpNdFJUZVEtMU01dWdBV2Nsa2VOaExpUVpjSWhSZHpYUjF4ZWRXaHQ0YkEwYk9BZTNsaWRjeUxHUGlaLXZFOF81R25GZndSRmVyeC00eENObEZVTTZIckw5bkhZNzA?oc=5",
-      "en": {
-        "title": "GOLD, SILVER MARKET TRACKER, DEC 14: MCX GOLD, SILVER PRICES FALL AFTER WEAK OPEN; CPI INFLATION DATA IN FOCUS NEXT",
-        "summary": "Gold, silver market tracker, Dec 14: MCX gold, silver prices fall after weak open; CPI inflation data in focus next. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$GOLD, $SPY / $QQQ | IMPACT: 10/10] Expect elevated two-way volatility in $GOLD, $SPY / $QQQ; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "সোনা, রৌপ্য বাজার ট্র্যাকার, 14 ডিসেম্বর: দুর্বল খোলার পরে MCX সোনা, রূপার দাম কমেছে; CPI মুদ্রাস্ফীতির তথ্য পরবর্তী ফোকাস",
-        "summary": "সোনা, রৌপ্য বাজার ট্র্যাকার, 14 ডিসেম্বর: দুর্বল খোলার পরে MCX সোনা, রূপার দাম কমেছে; CPI মুদ্রাস্ফীতির তথ্য পরবর্তী ফোকাস। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$GOLD, $SPY / $QQQ | প্রভাব: 10/10] $GOLD, $SPY / $QQQ-এ উচ্চতর দ্বি-মুখী অস্থিরতা আশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "1aa787a615172a9aaab0285516275777",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "CORPORATE ACTION",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "13:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNW5EQkxiN2Naa3RQSmV2Q3YzdkQ5SU54NWF2T2RabGxLTXpkS3pFUHNQV183VGpEX2lxakg1NExCWi15eko5UGZDU002aTJ0MnVkYmdNeTBIQUNRYU95c0VNMzhxaHdUcEJWLUlLTVNvT2EzMVE5S1VDS1hxbV9IYnFYZlVSTkhJYVo3Zl83SG1pNWVZM1lpbE0xX3hQZXp3ZHJiRkU0X1oweldST0E1N1JPWHpRUQ?oc=5",
-      "en": {
-        "title": "CORNER MARKET EMPLOYEES FACE LAYOFFS BEFORE CHRISTMAS",
-        "summary": "Corner Market Employees Face Layoffs Before Christmas. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "কর্নার মার্কেটের কর্মচারীরা ক্রিসমাসের আগে ছাঁটাইয়ের সম্মুখীন হন",
-        "summary": "কর্নার মার্কেটের কর্মচারীরা ক্রিসমাসের আগে ছাঁটাইয়ের সম্মুখীন হন। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "10e473a3003ccbedd19ac3e4d6192651",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 10,
-      "tickers": [
-        "$DXY / $SPY"
-      ],
-      "published_at": "13:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc25fNHY1Y3Y3cXN1R3dxWTVKcGZ6VXp6RDEzb3IydHFKM3BLN200S1VRWTBZZndoVE1NQ1Q4WjVyRTkyVXRaVVRMQU5mdkpTWUx5SnZkYjdlWmdTWTFuY2NncHRSXzlMWklLV3ZqWEx6MFA1U3diaDZSZjB3dEZIVlJ3X2FhX2ZLay04dUhwYzhzR2k0MVFjRk93?oc=5",
-      "en": {
-        "title": "WEEKLY: QUANTUM THREAT, RECORD CRYPTO INDUSTRY LOSSES, AND THE FED RATE",
-        "summary": "Weekly: Quantum Threat, Record Crypto Industry Losses, and the Fed Rate. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$DXY / $SPY | IMPACT: 10/10] Expect elevated two-way volatility in $DXY / $SPY; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "সাপ্তাহিক: কোয়ান্টাম থ্রেট, রেকর্ড ক্রিপ্টো ইন্ডাস্ট্রি লস, এবং ফেড রেট",
-        "summary": "সাপ্তাহিক: কোয়ান্টাম থ্রেট, রেকর্ড ক্রিপ্টো ইন্ডাস্ট্রি লস, এবং ফেড রেট। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$DXY / $SPY | প্রভাব: 10/10] $DXY / $SPY তে উচ্চতর দ্বিমুখী অস্থিরতা আশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "6d8d4c41e5f47df4d7d30a3361a788ba",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "SECURITY ALERT",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$ETH",
-        "$SOL"
-      ],
-      "published_at": "13:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OVVBUQ2RRQUVGV3pubkVMMmN4OEhtMTRkWDBQTjRrNkxyQXZ0MmFwRWVUcGRUbVBxbHR0NFhJVmlqZmV1QU5FYmJfUUY0bU1uZWxXUGZnT0hKbXNkeWtOYTBoTUxjQjVyR1BMYW1vM2ZyUDlpSU5qSmV0Z25udw?oc=5",
-      "en": {
-        "title": "SOLANA-BASED HYLO EXPLOIT TAKES NEW TURN AS HACKER MOVES $2.09 MILLION IN ETHEREUM",
-        "summary": "Solana-Based Hylo Exploit Takes New Turn as Hacker Moves $2.09 Million in Ethereum. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$ETH, $SOL | IMPACT: 10/10] Downside pressure expected on $ETH, $SOL; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "সোলানা-ভিত্তিক হাইলো এক্সপ্লয়েট নতুন মোড় নেয় কারণ হ্যাকার $2.09 মিলিয়ন ইথেরিয়ামে স্থানান্তরিত করেছে",
-        "summary": "সোলানা-ভিত্তিক হাইলো এক্সপ্লয়েট নতুন মোড় নেয় কারণ হ্যাকার ইথেরিয়ামে $2.09 মিলিয়ন স্থানান্তর করে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$ETH, $SOL | প্রভাব: 10/10] $ETH, $SOL-এ প্রত্যাশিত নিম্নচাপ; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "9289e5df2ee1d64e89f66d71fc805a25",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "13:55 UTC",
-      "source_link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "en": {
-        "title": "SPORTS BETTING REPORTEDLY LINKED TO INCREASES IN US BANKRUPTCY, SUICIDE",
-        "summary": "“For the average citizen, online sports betting is inescapable,” the report said.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "মার্কিন যুক্তরাষ্ট্রে দেউলিয়াত্ব, আত্মহত্যা বৃদ্ধির সাথে স্পোর্টস বাজির সম্পর্ক রয়েছে বলে জানা গেছে",
-        "summary": "\"গড় নাগরিকের জন্য, অনলাইন স্পোর্টস বেটিং অনিবার্য,\" রিপোর্টে বলা হয়েছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা আশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "fc1823fb0a99e635c159b5da761e4540",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "SECURITY ALERT",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "13:55 UTC",
-      "source_link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "en": {
-        "title": "AUSTRALIAN PM TO DISCUSS WAVE OF CYBERATTACKS WITH AI CHIEFS AT G-20",
-        "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "অস্ট্রেলিয়ার প্রধানমন্ত্রী G-20 এ এআই প্রধানদের সাথে সাইবার আক্রমণের তরঙ্গ নিয়ে আলোচনা করবেন",
-        "summary": "ব্লকচেইন নিরাপত্তা প্ল্যাটফর্ম ইমিউনিফি বলেছে যে 2026 সালের প্রথম 11 মাসে ক্রিপ্টো হ্যাক প্রায় তিনগুণ বেড়েছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "125a82e5592214664ec473ecb2670a5a",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "SECURITY ALERT",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$SOL"
-      ],
-      "published_at": "13:55 UTC",
-      "source_link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "en": {
-        "title": "HYLO OFFERS 10% BOUNTY TO RECOVER FUNDS AFTER $9.86M SOLANA EXPLOIT",
-        "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
-        "key_point": "[$SOL | IMPACT: 10/10] Downside pressure expected on $SOL; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "Hylo $9.86M Solana শোষণের পরে তহবিল পুনরুদ্ধার করার জন্য 10% অনুদান প্রদান করে",
-        "summary": "প্রোটোকল 48 ঘন্টার মধ্যে চুরি করা তহবিলের 90% চাওয়া হয়েছিল যখন একজন আক্রমণকারী হাইলোএসওএল মূল্যে হেরফের করে এবং তার উপার্জন পুলে আঘাত করে।",
-        "key_point": "[$SOL | প্রভাব: 10/10] $SOL-এর উপর প্রত্যাশিত নিম্নমুখী চাপ; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "6c86a3d8aba86bab75a4f1e3ce04f24c",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "13:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXVzRfUHdXY2FHazhSUmE0RUxVMEVHLTVyczZVc3Q4VWRzc1VuU2lrdFpBd0t6QUdLMG9XdGNsT2xpX2VWaGFBc2s1eFNPdUVsSWdYUFlUSk5TMVRsLUVHak4xaExhaWRNaEhJLW9sQmhHYUNhVjdz?oc=5",
-      "en": {
-        "title": "STRAIT OF HORMUZ TRAFFIC FALLS AS US WEIGHS AIR COVER OFF FUJAIRAH",
-        "summary": "Strait of Hormuz traffic falls as US weighs air cover off Fujairah. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "হরমুজ প্রণালীতে ট্র্যাফিক পড়ে যায় যখন মার্কিন যুক্তরাষ্ট্রের ফুজাইরাহ থেকে বিমানের কভার ওজন হয়",
-        "summary": "হরমুজ প্রণালীতে ট্র্যাফিক পড়ে যায় যখন মার্কিন যুক্তরাষ্ট্রের ফুজাইরাহ থেকে বিমানের কভার ওজন হয়। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "91628713fd5de102bfa976c6617994f2",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 10,
-      "tickers": [
-        "$BRENT"
-      ],
-      "published_at": "13:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWWVRS3dEcEtVVml3X19vaFNvbkVUUzFmQkJSTDBNYXFmMEFQQS1hNHRsVkZ2QURZdGFJR3c4YVI0QzF6cUN2LWFPb0RmZnpuMUlnVll5bFFhbERYU1l1a214MXVFRlpGZXdQb3BGNXV2YmlLVFdtME5CNzJicUp4RzQ0UDZLcFp5ZVkxUDlMWFM3dw?oc=5",
-      "en": {
-        "title": "IRGC: THREE OIL TANKERS EXPLODE IN STRAIT OF HORMUZ DESPITE US ESCORT",
-        "summary": "IRGC: Three Oil Tankers Explode in Strait of Hormuz Despite US Escort. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$BRENT | IMPACT: 10/10] Expect elevated two-way volatility in $BRENT; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "আইআরজিসি: মার্কিন এসকর্ট থাকা সত্ত্বেও হরমুজ প্রণালীতে তিনটি তেলের ট্যাঙ্কার বিস্ফোরিত হয়েছে",
-        "summary": "আইআরজিসি: মার্কিন এসকর্ট থাকা সত্ত্বেও হরমুজ প্রণালীতে তিনটি তেলের ট্যাঙ্কার বিস্ফোরিত হয়েছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$BRENT | প্রভাব: 10/10] $BRENT-এ উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "f6cbdbc3a1253d2d775325f11c590c4d",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 10,
-      "tickers": [
-        "$BRENT"
-      ],
-      "published_at": "13:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTZzeWwzMVZYZk1YUFVrOHFnek02Vnh4cFc5SkxBaWVNZGJKMFhIRndlUDlXSkJQZ1pPSl9FV2hCb3c5OUkxOVh2SlBMcVZLUlBiSDdGOUwyRW9VLVhQRG1CUjhESkgtYTlodEZtN2c3Q1RYeThsWDZZal9yV3h0QjUwUkdXUdIBiwFBVV95cUxPbElqR2hzMlpKMTFtekNPb3FvMmN1NkJyQ1dES1BfclRub0pOZjMtUjhGUnUxWXU3YnVub2ppcmotOG9rUFRfcVB0RUpsSHpWLVB4UE52bm1xSXJaeXZfV1gzVTljVGc0QUJXRlVVRk9Db24wcENpMnh6MnhYdy1xVTZZOWhXNjRQNTN3?oc=5",
-      "en": {
-        "title": "IRAN CLAIMS THREE OIL TANKERS HIT MINES AND CAUGHT FIRE IN THE STRAIT OF HORMUZ",
-        "summary": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$BRENT | IMPACT: 10/10] Expect elevated two-way volatility in $BRENT; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "ইরানের দাবি, হরমুজ প্রণালীতে তিনটি তেলের ট্যাঙ্কার খনিতে আঘাত করে এবং আগুন ধরে যায়",
-        "summary": "ইরানের দাবি, হরমুজ প্রণালীতে তিনটি তেলের ট্যাঙ্কার খনিতে আঘাত করে এবং আগুন ধরে যায়। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$BRENT | প্রভাব: 10/10] $BRENT-এ উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "829bdc87a8aa200369e5ac94d3a232a8",
-      "category": "commodities",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 10,
-      "tickers": [
-        "$SPY / $QQQ"
-      ],
-      "published_at": "13:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41dEVYUHdLM2hzZ2JSQnlFaGNyTzV4bDA1bEY2QVVrU2gzS25ONUdMREltRm1sTldDeDdJ?oc=5",
-      "en": {
-        "title": "BEYOND THE CPI: THE COMPLETE INFLATION STORY -- NOVEMBER 2026 - TALKMARKETS",
-        "summary": "Beyond The CPI: The Complete Inflation Story -- November 2026 - TalkMarkets. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$SPY / $QQQ | IMPACT: 10/10] Expect elevated two-way volatility in $SPY / $QQQ; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "বিয়ন্ড দ্য সিপিআই: দ্য কমপ্লিট ইনফ্লেশন স্টোরি -- নভেম্বর 2026 - টকমার্কেটস",
-        "summary": "বিয়ন্ড দ্য সিপিআই: দ্য কমপ্লিট ইনফ্লেশন স্টোরি -- নভেম্বর 2026 - টকমার্কেটস। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$SPY / $QQQ | প্রভাব: 10/10] $SPY / $QQQ-এ উচ্চতর দ্বি-মুখী অস্থিরতা আশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "e149cb7bf352faf8948f030af0fdae30",
-      "category": "commodities",
-      "is_urgent": true,
-      "badge": "EARNINGS INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 10,
-      "tickers": [
-        "$GOLD",
-        "$DXY / $SPY"
-      ],
-      "published_at": "13:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTHI1dmN1OXRYOERJSjBMeEcta0lWMGhxbjVaeHlGM0gtREhTSnRqc2djeDV4UWZpZGl5R3JpdHhHWE4zektCV0hmdmo3T2RndWJUSFdRb1Q3Ull6cTFKU0JPN1dvZmdQNlV5d04yVTJEVURDeVB0aFZTU09NY1pvSjZQQjVfZ1ZfNjE1MG9BN1VoS3BSUWxtT0lmTHVWOVR1Yk5oRk9EMTVEdVdJ0gGyAUFVX3lxTE40WnRfSUE3Y3NhaTVSQVVZWXg2bVNneGtkYlVkWWliXzh4TzlTc2VFeF9HZWxOMXBJeU9hY0RyRng1OU1FTl9hbmNPeTFEcXpvd013Tkl0OTluc1ZQeU1OSURhUFlIQ1lvYzhNcUIwUk8yamx4MG9GTDhNdldFU0kwRU9MbGQ4NVhfUFJ5RVBaX0NielVxTHNGQnVGZTlvbWpidXRIRC1ybGFsQUpmVkxjY1E?oc=5",
-      "en": {
-        "title": "GOLD & SILVER VOLATILITY: US INFLATION & FED GUIDANCE AWAITED",
-        "summary": "Gold & Silver Volatility: US Inflation & Fed Guidance Awaited. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$GOLD, $DXY / $SPY | IMPACT: 10/10] Expect elevated two-way volatility in $GOLD, $DXY / $SPY; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "স্বর্ণ ও রৌপ্য অস্থিরতা: মার্কিন মুদ্রাস্ফীতি এবং ফেড নির্দেশিকা প্রতীক্ষিত",
-        "summary": "স্বর্ণ ও রৌপ্য অস্থিরতা: মার্কিন মুদ্রাস্ফীতি এবং ফেড নির্দেশিকা প্রতীক্ষিত। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$GOLD, $DXY / $SPY | প্রভাব: 10/10] $GOLD, $DXY / $SPY-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "c7073bbaa0dd291aa59467b10a17529a",
-      "category": "commodities",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 10,
-      "tickers": [
-        "$BRENT",
-        "$WTI",
-        "$SPY / $QQQ"
-      ],
-      "published_at": "13:55 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObjZQWE5seWEyWFZQMklSYWNhajdDSnNjMnhZYW5DQWhKcVBZUjVZcy1vdzd5U19tMEZTRzk0NTVfLWMtWHlFY01rTER4cnNyNXByVG4xQ0h1eFlPWDlPQjRteXB5d1VrUko3NGxMZXpEZzdiMHk4aGY4aHpxUnJoR0JHTWR2SnF1V1NMV1RnaUdoR3VGRkcxQ3FOSjdmQ2FSTW5uSDZvMnlTeUR3MFJRWU9kQ3FmcEdmWVJUS1BsN1pHQzJYVENUOXZCQThyVDRJMnJIUmpzSDVnd9IB2gFBVV95cUxObjZQWE5seWEyWFZQMklSYWNhajdDSnNjMnhZYW5DQWhKcVBZUjVZcy1vdzd5U19tMEZTRzk0NTVfLWMtWHlFY01rTER4cnNyNXByVG4xQ0h1eFlPWDlPQjRteXB5d1VrUko3NGxMZXpEZzdiMHk4aGY4aHpxUnJoR0JHTWR2SnF1V1NMV1RnaUdoR3VGRkcxQ3FOSjdmQ2FSTW5uSDZvMnlTeUR3MFJRWU9kQ3FmcEdmWVJUS1BsN1pHQzJYVENUOXZCQThyVDRJMnJIUmpzSDVndw?oc=5",
-      "en": {
-        "title": "CPI, WPI INFLATION, CRUDE OIL PRICES, FII FLOWS TO GUIDE MARKETS THIS WEEK",
-        "summary": "CPI, WPI inflation, crude oil prices, FII flows to guide markets this week. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$BRENT, $WTI, $SPY / $QQQ | IMPACT: 10/10] Expect elevated two-way volatility in $BRENT, $WTI, $SPY / $QQQ; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "সিপিআই, ডব্লিউপিআই মুদ্রাস্ফীতি, অপরিশোধিত তেলের দাম, এফআইআই প্রবাহ এই সপ্তাহে বাজারকে গাইড করতে",
-        "summary": "CPI, WPI মুদ্রাস্ফীতি, অপরিশোধিত তেলের দাম, FII প্রবাহ এই সপ্তাহে বাজারের নির্দেশনা দেয়। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$BRENT, $WTI, $SPY / $QQQ | প্রভাব: 10/10] $BRENT, $WTI, $SPY / $QQQ-এ উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
       }
     }
   ]
