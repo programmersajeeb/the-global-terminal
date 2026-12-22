@@ -1,26 +1,26 @@
 {
-  "updated_at": "22 Dec 2026, 05:02 UTC",
+  "updated_at": "22 Dec 2026, 12:39 UTC",
   "total_count": 120,
   "market": [
     {
       "symbol": "BTC/USD",
-      "price": "$45,575",
-      "change": -0.22
+      "price": "$45,463",
+      "change": 0.91
     },
     {
       "symbol": "ETH/USD",
-      "price": "$1,490",
-      "change": -1.28
+      "price": "$1,469",
+      "change": -1.5
     },
     {
       "symbol": "SOL/USD",
-      "price": "$57.79",
-      "change": -2.47
+      "price": "$57.46",
+      "change": -0.45
     },
     {
       "symbol": "BNB/USD",
       "price": "$444",
-      "change": -0.36
+      "change": 0.84
     },
     {
       "symbol": "S&P 500",
@@ -49,15 +49,203 @@
       "probability": "26%"
     },
     {
+      "title": "MegaETH airdrop by...?",
+      "probability": "2%"
+    },
+    {
       "title": "Democratic Presidential Nominee 2028",
       "probability": "14%"
     },
     {
       "title": "Presidential Election Winner 2028",
-      "probability": "10%"
+      "probability": "9%"
     }
   ],
   "articles": [
+    {
+      "id": "7763b662889e3a2c8f598f21faeab497",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "EARNINGS INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "12:39 UTC",
+      "source_link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "en": {
+        "title": "US FEDERAL TRADE COMMISSION SUES ROBLOX AND ITS CEO FOR 'EMPTY PROMISES' OVER CHILD SAFETY CLAIMS",
+        "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "ইউএস ফেডারেল ট্রেড কমিশন শিশু সুরক্ষা দাবি নিয়ে 'খালি প্রতিশ্রুতি'র জন্য রোবলক্স এবং এর সিইওর বিরুদ্ধে মামলা করেছে",
+        "summary": "মার্কিন ফেডারেল এজেন্সি গেমিং প্ল্যাটফর্মটিকে শিশু সুরক্ষার চেয়ে রাজস্বকে অগ্রাধিকার দেওয়ার অভিযোগ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "78228c28ef188e3c0eeb0af8b6d0364c",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BULLISH",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "12:38 UTC",
+      "source_link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+      "en": {
+        "title": "MEDICARE ADVANTAGE’S BIGGEST WINNER IN 2026? HUMANA’S STOCK.",
+        "summary": "The health insurer’s stock has soared 72% so far this year. Will next year be another banner year?",
+        "key_point": "[$MACRO | IMPACT: 9/10] Positive momentum catalyst for $MACRO; monitor breakout volume and long positioning."
+      },
+      "bn": {
+        "title": "2026 সালে মেডিকেয়ার অ্যাডভান্টেজের সবচেয়ে বড় বিজয়ী? Humana এর স্টক।",
+        "summary": "এই বছর এ পর্যন্ত স্বাস্থ্য বীমাকারীর স্টক 72% বেড়েছে। আগামী বছর কি আরেকটি ব্যানার বছর হবে?",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-এর জন্য ইতিবাচক গতির অনুঘটক; ব্রেকআউট ভলিউম এবং দীর্ঘ অবস্থান নিরীক্ষণ।"
+      }
+    },
+    {
+      "id": "e626e1793fcc74b1b1eed2972d4680df",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "EARNINGS INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "12:38 UTC",
+      "source_link": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+      "en": {
+        "title": "WHY CITI SAYS STOCKS HAVE ROOM TO BREATHE RIGHT NOW, YET ARE MISSING A CRUCIAL SPARK",
+        "summary": "Earnings revisions have slowed markedly in the last quarter of 2026, removing some of the impetus behind stocks. Good fourth-quarter numbers hitting the tape in January could fuel further gains.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "সিটি কেন বলে যে স্টকগুলির এই মুহূর্তে শ্বাস নেওয়ার জায়গা আছে, তবুও একটি গুরুত্বপূর্ণ স্ফুলিঙ্গ অনুপস্থিত",
+        "summary": "2026 সালের শেষ ত্রৈমাসিকে আয় সংশোধনগুলি উল্লেখযোগ্যভাবে ধীর হয়েছে, স্টকগুলির পিছনে কিছু প্রেরণাকে সরিয়ে দিয়েছে৷ জানুয়ারিতে টেপ আঘাত করা ভাল চতুর্থ-ত্রৈমাসিক সংখ্যা আরও লাভের জ্বালানি দিতে পারে।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "ec5b35da93073a0d89d626f67e69d99d",
+      "category": "crypto",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BULLISH",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "12:38 UTC",
+      "source_link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "en": {
+        "title": "RUSSIA PASSES BILL WITH UP TO 5 YEARS IN PRISON FOR ILLEGAL CRYPTO MINING",
+        "summary": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Positive momentum catalyst for $MACRO; monitor breakout volume and long positioning."
+      },
+      "bn": {
+        "title": "রাশিয়া অবৈধ ক্রিপ্টো মাইনিংয়ের জন্য 5 বছর পর্যন্ত কারাদণ্ড সহ বিল পাস করেছে",
+        "summary": "রাশিয়ান আইন প্রণেতারা বেআইনি ক্রিপ্টো মাইনিংয়ের জন্য ফৌজদারি শাস্তি অনুমোদন করেছেন, যার মধ্যে মৌলিক অপরাধের অধীনে অনিবন্ধিত অপারেটরদের জন্য $18,000 পর্যন্ত জরিমানা রয়েছে।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-এর জন্য ইতিবাচক গতির অনুঘটক; ব্রেকআউট ভলিউম এবং দীর্ঘ অবস্থান নিরীক্ষণ।"
+      }
+    },
+    {
+      "id": "49beb625c1d515428125f3a3768cfb2f",
+      "category": "crypto",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "12:38 UTC",
+      "source_link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "en": {
+        "title": "BANKS VS CRYPTO: WHO IS MORE RESILIENT TO AI AND QUANTUM THREATS?",
+        "summary": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "ব্যাঙ্ক বনাম ক্রিপ্টো: কে এআই এবং কোয়ান্টাম হুমকির জন্য বেশি স্থিতিস্থাপক?",
+        "summary": "ব্যাঙ্কগুলি অ্যাকাউন্ট অ্যাক্সেস পুনরুদ্ধার করতে পারে এবং সম্ভাব্য ক্ষতিপূরণ দিতে পারে, যখন স্ব-হেফাজত একটি ক্রিপ্টোগ্রাফিক আক্রমণের পরে কম পুনরুদ্ধারের বিকল্প সরবরাহ করে।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "edd0ab4720cd56876f9a5b45655f11f9",
+      "category": "crypto",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$BTC"
+      ],
+      "published_at": "12:38 UTC",
+      "source_link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "en": {
+        "title": "ETHER ETFS NOTCH 3-DAY INFLOW STREAK AS BITCOIN OUTFLOWS RESUME",
+        "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+        "key_point": "[$BTC | IMPACT: 9/10] Expect elevated two-way volatility in $BTC; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "বিটকয়েন আউটফ্লো পুনরায় শুরু হওয়ায় ইথার ETFs 3-দিনের ইনফ্লো স্ট্রিককে চিহ্নিত করেছে",
+        "summary": "ইথার ETFs তিন ট্রেডিং দিনে $119 মিলিয়ন আকৃষ্ট করেছে, 11-সপ্তাহের বহিঃপ্রবাহের স্ট্রীক শেষ করার পরে যাতে বিনিয়োগকারীরা $3.4 বিলিয়ন প্রত্যাহার করে।",
+        "key_point": "[$BTC | প্রভাব: 9/10] $BTC-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "1c29b519fbc791d9fd536931ea60ca87",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "12:39 UTC",
+      "source_link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "en": {
+        "title": "INDIA BANS FOREIGNERS FROM JOINING ANTI-GOVERNMENT PROTESTS",
+        "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "ভারত সরকারবিরোধী বিক্ষোভে বিদেশিদের যোগদান নিষিদ্ধ করেছে",
+        "summary": "বলিউড অভিনেতা ইমরান খানকে বিক্ষোভে অংশ নেওয়ার পর তাকে ভারত ছাড়ার নির্দেশ দেওয়ার কয়েক সপ্তাহ পরে এই আদেশ আসে।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "6ea2a5434fa36a2346c179bb756c3c94",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "12:39 UTC",
+      "source_link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "en": {
+        "title": "US PASSES BILL TO BAN PREDICTION MARKET BETS ON DEATH AND WAR",
+        "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "মার্কিন যুক্তরাষ্ট্র মৃত্যু এবং যুদ্ধের পূর্বাভাস বাজার বাজি নিষিদ্ধ করার বিল পাস করেছে",
+        "summary": "ভবিষ্যদ্বাণী প্ল্যাটফর্মগুলি ক্রমবর্ধমান যাচাই-বাছাইয়ের মুখোমুখি হচ্ছে যখন ব্যবহারকারীরা বিতর্কিত বাজিতে নগদ অর্থ প্রদান করেছেন।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
     {
       "id": "f25a9a1e75723a81841c7e6e82f2fd99",
       "category": "stock",
@@ -2649,191 +2837,6 @@
         "title": "এসইসি কমিশনার গ্রেগ সানকি প্রটেক্ট কলেজ স্পোর্টস অ্যাক্টকে 'একটি গুরুত্বপূর্ণ পদক্ষেপ' বলে অভিহিত করেছেন",
         "summary": "এসইসি কমিশনার গ্রেগ সানকি প্রটেক্ট কলেজ স্পোর্টস অ্যাক্টকে 'একটি গুরুত্বপূর্ণ পদক্ষেপ' বলে অভিহিত করেছেন। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
         "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "e88f13c3ad45ae034632d95edf3baff9",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BEARISH",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "19:11 UTC",
-      "source_link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "en": {
-        "title": "PREDICTION MARKET ODDS OF LUTNICK LEAVING COMMERCE FALL AFTER SENATE HEARING",
-        "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "সেনেটের শুনানির পর Lutnick ছেড়ে কমার্স পতনের পূর্বাভাস বাজার মতভেদ",
-        "summary": "আইন প্রণেতারা মার্কিন চিপ রপ্তানি নিয়ন্ত্রণ নিয়ে বাণিজ্য সচিব হাওয়ার্ড লুটনিককে প্রশ্ন করেছিলেন। প্রেসিডেন্ট ডোনাল্ড ট্রাম্প বলেছেন লুটনিক নিজেকে ভালোভাবে রক্ষা করেছেন।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "fb98e84e19f73edaf454718158788f73",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$JPM"
-      ],
-      "published_at": "19:11 UTC",
-      "source_link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-      "en": {
-        "title": "PIRRO SLAMS JPMORGAN CHASE, CAPITAL ONE FOR DEBANKING TRUMP BUT SAYS NO LAWS WERE BROKEN",
-        "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-        "key_point": "[$JPM | IMPACT: 9/10] Expect elevated two-way volatility in $JPM; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "পিরো জেপি মরগান চেজ, ক্যাপিটাল ওয়ান ট্রাম্পকে ডিব্যাঙ্ক করার জন্য নিন্দা করেছেন কিন্তু বলেছেন যে কোনও আইন ভাঙা হয়নি",
-        "summary": "মার্কিন অ্যাটর্নি জেনাইন পিরো জেপি মরগান চেজ এবং ক্যাপিটাল ওয়ানকে রাজনৈতিক ও ধর্মীয় বিশ্বাসের কারণে ট্রাম্প এবং অন্যান্য গ্রাহকদের ডিব্যাঙ্কিং করার জন্য অভিযুক্ত করেছেন।",
-        "key_point": "[$JPM | প্রভাব: 9/10] $JPM-এ উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "d260f1b87afc3515d16e2fbf83f60918",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BEARISH",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "19:11 UTC",
-      "source_link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-      "en": {
-        "title": "WHY CYBERSECURITY STOCKS ARE A ‘CONTRA-AI TRADE’ BUILT TO WIN IN ALMOST ANY SCENARIO, ACCORDING TO BOFA",
-        "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "কেন সাইবার সিকিউরিটি স্টকগুলি একটি 'বিরুদ্ধ-এআই ট্রেড' যা প্রায় যেকোনো পরিস্থিতিতে জেতার জন্য নির্মিত, বোফা অনুসারে",
-        "summary": "একজন বিশ্লেষক বলেছেন, \"এআই ব্যয় ত্বরান্বিত, সমতল বা ধীর হয়ে যায় কিনা চাহিদা ধরে রাখে, কারণ সক্ষম মডেলগুলি আক্রমণকারীদের হাতে থাকে,\" একজন বিশ্লেষক বলেছেন।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "1ee65625440871b492d725099b114a22",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BULLISH",
-      "impact_score": 9,
-      "tickers": [
-        "$BTC",
-        "$COIN"
-      ],
-      "published_at": "19:11 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejNRV0RQdy1BcDZKRERjSHgxdkloR2pmT01QejhqRjJ3RGs1M2pFeGExT1lIeVJSUGFvQTIxZ1pzOFlvdV9xRldvT1ZyUmVXTm1kSDNJWXRJTUpiX0lDQldEZUlIMy1hS3pjYzRMZEphdkI4YTdCZFdFSnRIS3RDVGNSOFFyMjE5V3dKMUFzWVZNUUJnblpyS0lXRDFrWWJOZmZhelhB?oc=5",
-      "en": {
-        "title": "BITGO BEATS COINBASE, KEEPER OF BLACKROCK'S BITCOIN, BY 0.8 POINTS",
-        "summary": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$BTC, $COIN | IMPACT: 9/10] Positive momentum catalyst for $BTC, $COIN; monitor breakout volume and long positioning."
-      },
-      "bn": {
-        "title": "BitGo Beats Coinbase, BlackRock-এর Bitcoin-এর রক্ষক, 0.8 পয়েন্ট দ্বারা",
-        "summary": "BitGo Beats Coinbase, BlackRock-এর Bitcoin-এর রক্ষক, 0.8 পয়েন্ট দ্বারা। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$BTC, $COIN | প্রভাব: 9/10] $BTC, $COIN এর জন্য ইতিবাচক গতির অনুঘটক; ব্রেকআউট ভলিউম এবং দীর্ঘ অবস্থান নিরীক্ষণ।"
-      }
-    },
-    {
-      "id": "311b4c2d47c0108428ed0ee3e07395df",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$XRP"
-      ],
-      "published_at": "19:11 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0FFWFZyOWxQZFU4Slk2bWM3dnA2aDFqcjRPTUJBeFpNQ1cxRndUREFvbll6dDZhZThkZmVRODZXVVpJVFlCeHFOOXpnVy1UNlpSQU1CSzZCeldKdnI2Qk1xWEU1aWw3dk9mZnlvaE0wQXNYRkhsbVl6Tms3Qm43dVdOSXU4dlRkdTJva2p5aTgyXzRkX2ZWdHdpb3ZmZE9MdWlSVVlMQm5FUjQ?oc=5",
-      "en": {
-        "title": "XRP VS. STOCKS: SEC FILING REVEALS HOW A $26.7 BILLION ASSET MANAGER TREATS CRYPTO",
-        "summary": "XRP vs. Stocks: SEC Filing Reveals How a $26.7 Billion Asset Manager Treats Crypto. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$XRP | IMPACT: 9/10] Expect elevated two-way volatility in $XRP; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "XRP বনাম স্টকস: SEC ফাইলিং প্রকাশ করে কিভাবে একটি $26.7 বিলিয়ন অ্যাসেট ম্যানেজার ক্রিপ্টোকে ব্যবহার করে",
-        "summary": "XRP বনাম. স্টক: SEC ফাইলিং প্রকাশ করে যে কিভাবে একটি $26.7 বিলিয়ন সম্পদ ব্যবস্থাপক ক্রিপ্টোকে ব্যবহার করে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$XRP | প্রভাব: 9/10] $XRP-এ উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "52b23ff3b2f5f97dcd43dceac2325b95",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BEARISH",
-      "impact_score": 9,
-      "tickers": [
-        "$BNB"
-      ],
-      "published_at": "19:11 UTC",
-      "source_link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "en": {
-        "title": "BINANCE RESTRICTS KUCOIN TRANSACTIONS FOLLOWING EU SANCTIONS",
-        "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
-        "key_point": "[$BNB | IMPACT: 9/10] Downside pressure expected on $BNB; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "Binance EU নিষেধাজ্ঞা অনুসরণ করে KuCoin লেনদেন সীমাবদ্ধ করে",
-        "summary": "ক্রিপ্টো এক্সচেঞ্জ সতর্ক করেছে যে অনুমোদিত সত্তা জড়িত লেনদেনের চেষ্টা সম্মতি পর্যালোচনা এবং ওয়ালেট সীমাবদ্ধতা ট্রিগার করতে পারে।",
-        "key_point": "[$BNB | প্রভাব: 9/10] $BNB-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "78b0d6b1fb9a8825dac91e8a04d58fc2",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BULLISH",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "19:11 UTC",
-      "source_link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "en": {
-        "title": "BITTENSOR UPGRADES TO QUANTUM-RESISTANT SIGNATURES WITH EMERGENCY ‘KILL SWITCH’",
-        "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Positive momentum catalyst for $MACRO; monitor breakout volume and long positioning."
-      },
-      "bn": {
-        "title": "বিটেন্সর জরুরী 'কিল সুইচ' সহ কোয়ান্টাম-প্রতিরোধী স্বাক্ষরগুলিতে আপগ্রেড করে",
-        "summary": "বিকেন্দ্রীভূত AI নেটওয়ার্ক বলে যে এটি TAO হোল্ডারদের তাদের ওয়ালেট স্থানান্তর করার প্রয়োজন ছাড়াই কোয়ান্টাম হুমকির বিরুদ্ধে তার মূল অবকাঠামো সুরক্ষিত করেছে।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-এর জন্য ইতিবাচক গতির অনুঘটক; ব্রেকআউট ভলিউম এবং দীর্ঘ অবস্থান নিরীক্ষণ।"
-      }
-    },
-    {
-      "id": "e348dc607c3235f8acd7ff732e071797",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BULLISH",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "19:11 UTC",
-      "source_link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "en": {
-        "title": "SEC STAFF GRANTS RELIEF FOR BULLISH, EQUINITI STOCK TOKENIZATION",
-        "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Positive momentum catalyst for $MACRO; monitor breakout volume and long positioning."
-      },
-      "bn": {
-        "title": "SEC কর্মীরা বুলিশ, ইকুইনিটি স্টক টোকেনাইজেশনের জন্য ত্রাণ প্রদান করে",
-        "summary": "সিদ্ধান্তটি এই সপ্তাহে টোকেনাইজড সিকিউরিটিজ জড়িত নিয়ন্ত্রক ত্রাণের দ্বিতীয় দৃষ্টান্ত চিহ্নিত করে, সম্পদ ব্যবস্থাপক উইজডমট্রির সাথে জড়িত অনুরূপ পদক্ষেপের পরে।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-এর জন্য ইতিবাচক গতির অনুঘটক; ব্রেকআউট ভলিউম এবং দীর্ঘ অবস্থান নিরীক্ষণ।"
       }
     }
   ]
