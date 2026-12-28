@@ -1,26 +1,26 @@
 {
-  "updated_at": "28 Dec 2026, 01:00 UTC",
+  "updated_at": "28 Dec 2026, 08:02 UTC",
   "total_count": 120,
   "market": [
     {
       "symbol": "BTC/USD",
-      "price": "$49,193",
-      "change": -0.04
+      "price": "$47,973",
+      "change": -3.2
     },
     {
       "symbol": "ETH/USD",
-      "price": "$1,576",
-      "change": -0.08
+      "price": "$1,530",
+      "change": -3.74
     },
     {
       "symbol": "SOL/USD",
-      "price": "$59.76",
-      "change": 0.01
+      "price": "$58.43",
+      "change": -2.95
     },
     {
       "symbol": "BNB/USD",
-      "price": "$465",
-      "change": -0.27
+      "price": "$454",
+      "change": -3.43
     },
     {
       "symbol": "S&P 500",
@@ -49,6 +49,10 @@
       "probability": "24%"
     },
     {
+      "title": "MegaETH airdrop by...?",
+      "probability": "2%"
+    },
+    {
       "title": "Democratic Presidential Nominee 2028",
       "probability": "10%"
     },
@@ -58,6 +62,376 @@
     }
   ],
   "articles": [
+    {
+      "id": "291a76abe42343c74593b9403818a632",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "08:01 UTC",
+      "source_link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "en": {
+        "title": "THE FEDERAL RESERVE IS THE 'MOST DANGEROUS ENEMY' OF THE U.S., TRUMP SAYS, CALLING FOR LOWER RATES",
+        "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+        "key_point": "[$MACRO | IMPACT: 10/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "ফেডারেল রিজার্ভ হল মার্কিন যুক্তরাষ্ট্রের 'সবচেয়ে বিপজ্জনক শত্রু', ট্রাম্প বলেছেন, নিম্ন হারের আহ্বান জানিয়েছেন",
+        "summary": "\"ফেডারেল রিজার্ভ, চীন, রাশিয়া বা অন্য কেউ নয়, আমাদের দেশের সবচেয়ে বড় এবং সবচেয়ে বিপজ্জনক শত্রু\": ট্রাম্প",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "f25a9a1e75723a81841c7e6e82f2fd99",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 10,
+      "tickers": [
+        "$DXY / $SPY"
+      ],
+      "published_at": "08:01 UTC",
+      "source_link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "en": {
+        "title": "THE FED IS RETHINKING HOW IT SIGNALS INTEREST RATES. WHAT COULD REPLACE THE ‘DOT PLOT’?",
+        "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+        "key_point": "[$DXY / $SPY | IMPACT: 10/10] Expect elevated two-way volatility in $DXY / $SPY; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "ফেড পুনর্বিবেচনা করছে কিভাবে এটি সুদের হার সংকেত দেয়। কি 'ডট প্লট' প্রতিস্থাপন করতে পারে?",
+        "summary": "কেন্দ্রীয় ব্যাংকের বিখ্যাত \"ডট প্লট\" অনিশ্চিত ভবিষ্যতের মুখোমুখি।",
+        "key_point": "[$DXY / $SPY | প্রভাব: 10/10] $DXY / $SPY-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "2019f7fc59eab05772f4e61374330142",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 10,
+      "tickers": [
+        "$DXY / $SPY"
+      ],
+      "published_at": "08:01 UTC",
+      "source_link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "en": {
+        "title": "NEW YORK FED PRESIDENT WILLIAMS SAYS AI-DRIVEN INFLATION LIKELY WILL REQUIRE HIGHER INTEREST RATES",
+        "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+        "key_point": "[$DXY / $SPY | IMPACT: 10/10] Expect elevated two-way volatility in $DXY / $SPY; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "নিউইয়র্ক ফেডের প্রেসিডেন্ট উইলিয়ামস বলেছেন যে এআই-চালিত মুদ্রাস্ফীতির জন্য উচ্চ সুদের হারের প্রয়োজন হবে",
+        "summary": "উইলিয়ামস সিএনবিসিকে একটি লাইভ সাক্ষাত্কারে বলেছিলেন যে এআই অর্থনীতিতে চাহিদা তৈরি করছে যা দাম বাড়িয়ে দিচ্ছে।",
+        "key_point": "[$DXY / $SPY | প্রভাব: 10/10] $DXY / $SPY-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "f04720f8e0c6d1572c01aab3642786b1",
+      "category": "crypto",
+      "is_urgent": true,
+      "badge": "SECURITY ALERT",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "08:02 UTC",
+      "source_link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "en": {
+        "title": "NO ‘MERRY CHRISTMAS’ FOR CRYPTO AS HOLIDAY HACKS HIT RECORD HIGH",
+        "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "ক্রিপ্টোর জন্য 'মেরি ক্রিসমাস' নেই কারণ হলিডে হ্যাক রেকর্ড উচ্চতায় পৌঁছেছে৷",
+        "summary": "অন্তত 13টি ক্রিপ্টো প্রকল্প এবং প্ল্যাটফর্মকে তিন দিনের মধ্যে লক্ষ্যবস্তু করা হয়েছিল, যখন এশিয়া জুড়ে ব্যাঙ্কগুলি ডিজিটাল ব্যাঙ্কিং পরিষেবাগুলি স্থগিত বা সীমাবদ্ধ করেছিল।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "00659cff237c1ef0277653f9130ab65a",
+      "category": "crypto",
+      "is_urgent": true,
+      "badge": "SECURITY ALERT",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$BTC",
+        "$ETH",
+        "$COIN"
+      ],
+      "published_at": "08:02 UTC",
+      "source_link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "en": {
+        "title": "COINBASE’S CHRISTMAS EXPLOIT, BITCOIN’S SANTA RALLY: HODLER’S DIGEST",
+        "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+        "key_point": "[$BTC, $ETH, $COIN | IMPACT: 10/10] Downside pressure expected on $BTC, $ETH, $COIN; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "কয়েনবেসের ক্রিসমাস শোষণ, বিটকয়েনের সান্তা সমাবেশ: হডলারস ডাইজেস্ট",
+        "summary": "ক্রিপ্টো হ্যাকাররা ক্রিসমাস বন্ধ করেনি, ছুটির দিনে হিট ফার্মগুলির মধ্যে Coinbase সহ। ইতিমধ্যে, বিটকয়েন সংক্ষেপে $50,000 পুনরুদ্ধার করেছে এবং ইথেরিয়াম ডেভেলপাররা কোয়ান্টাম হুমকি মোকাবেলা করার জন্য উন্নত পরিকল্পনা করেছে।",
+        "key_point": "[$BTC, $ETH, $COIN | প্রভাব: 10/10] $BTC, $ETH, $COIN-এর উপর নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "5f975269b996584de8c89eab7893c2e8",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "08:02 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaG5WckpDcFlfSlFjODF3dU9XMXJsUUVseTdzaHh0SkdqY3M4b05WdjZZRjF4QWpjRlVxa3JGLWlYWTVucTdIT3lqVU5RVmJPR0hBYlREcFFqT245T21KVHBGUkItYW1CUEJNOWFGMTFjc2lFa0ZvOG1lMXkxQ2wwTFREYW53Nms4b3BxLVgtTDFWQXlDb0FHVDV4SnRNbzJQdERfZ3hR?oc=5",
+      "en": {
+        "title": "TANKER STRUCK IN STRAIT OF HORMUZ IN LATEST ROUND OF ATTACKS",
+        "summary": "Tanker struck in Strait of Hormuz in latest round of attacks. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "সর্বশেষ রাউন্ডের হামলায় হরমুজ প্রণালীতে ট্যাঙ্কার আঘাত হানে",
+        "summary": "সর্বশেষ রাউন্ডের হামলায় হরমুজ প্রণালীতে ট্যাঙ্কার আঘাত হানে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "066d5943406de4271f0f9675da84763f",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "08:02 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQmRXT2traFpBZUV5Nkl3dURDZFN6RDBSdE5rR3ZOd083QW9IdTZhaG1vaEQ0U01MbFE2THc4UDlaOVZacTQxU0ViXzYydGIxSjNlak42MjFSRWREbG1pbVFnbThCSjZPZE5ESGpTYllFUm5haXRRUWdtZ2dmS3E3cmpuNFZiR3l0Nk1XWEhrRFdvb1dJb1h6V251bm1nanQ3RG95XzVwa1k3N2l3TGhyRVFrbmxtaHJ0NXFnMXZUY0c?oc=5",
+      "en": {
+        "title": "IRAN SAYS 3 MORE TANKERS STRUCK SEA MINES, CAUGHT FIRE EAST OF STRAIT OF HORMUZ - ANADOLU AJANSI",
+        "summary": "Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz - Anadolu Ajansı. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "ইরান বলেছে যে আরও 3টি ট্যাঙ্কার সমুদ্রের খনিতে আঘাত করেছে, হরমুজ প্রণালীর পূর্বে আগুন ধরেছে - আনাদোলু আজানসি",
+        "summary": "ইরান বলেছে যে আরও 3টি ট্যাঙ্কার সমুদ্রের খনিতে আঘাত করেছে, হরমুজ প্রণালীর পূর্বে আগুন ধরেছে - আনাদোলু আজানসি। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "592f9f8fe756e87d33da5c0cf5587bd2",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "08:02 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUGJfTU1VMnpJYTgtNU5HcFBzLW45QjE4QVhtZjJHUkxCZWZTbXNFTUQzQTRabTVyVndwZWtqWnlCbTZFSkN0VV9TVFFubTZnbjd1MW1ERFl6WlJVdjJnYzYxbzVteFQzRnBBYzF0U1djU0kycmxybGVoOXNzWm4zLWJKS2lkLUxRaTVjbVM2Q3kwTlZ5a1J4NnZrM1otWU9GdTZxZ3JSaG1PQUhjUER0OV9UWlhvT0RpeTdvOHctd0JDOEpONnc0RjJ4QjZqVzc0am9icm56cllKa2JKcHp0cU5kYk9mVjZrZlc2aQ?oc=5",
+      "en": {
+        "title": "CHINESE BULKER REPORTS EXPLOSION IN HORMUZ AS FRESH ATTACKS MOUNT IN MIDDLE EAST AND BLACK SEA REGIONS",
+        "summary": "Chinese bulker reports explosion in Hormuz as fresh attacks mount in Middle East and Black Sea regions. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "চীনা বাল্কার হরমুজে বিস্ফোরণের খবর দিয়েছে যখন মধ্যপ্রাচ্য এবং কৃষ্ণ সাগর অঞ্চলে নতুন হামলা হচ্ছে",
+        "summary": "চীনা বাল্কার হরমুজে বিস্ফোরণের খবর দিয়েছে যখন মধ্যপ্রাচ্য এবং কৃষ্ণ সাগর অঞ্চলে নতুন হামলা হচ্ছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "54f9dc48957d6a284245db320ae433a7",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "08:02 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSDgwQkU2TVBhWFhEakNqRmozWC13a3VIS19kdF9qSVcybTA5ckxETnFpbmpFclRTbHhaUVpjdlZzUDFRbGQyRnU3RnlEeE51M1RGeXBrM1JEY0pBN21XaXJ0RFZoMGlzTmE0anV5LWZkVjhVb3RXdjlNR0EwQkJuVWVOcUVRN2NtSmFSb3dtV0RpcHJmckN5czFlQjJyYW5JWkExdktR?oc=5",
+      "en": {
+        "title": "SOM CRUISE MISSILE BY THE NUMBERS: TURKEY’S STANDOFF STRIKE WEAPON",
+        "summary": "SOM Cruise Missile by the Numbers: Turkey’s Standoff Strike Weapon. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "সংখ্যা অনুসারে এসওএম ক্রুজ মিসাইল: তুরস্কের স্ট্যান্ডঅফ স্ট্রাইক ওয়েপন",
+        "summary": "সংখ্যা অনুসারে এসওএম ক্রুজ মিসাইল: তুরস্কের স্ট্যান্ডঅফ স্ট্রাইক ওয়েপন। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "1f972eb095aed4d20ff0ba0540aef246",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 10,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "08:02 UTC",
+      "source_link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "en": {
+        "title": "ZELENSKY HAILS STRIKE ON RUSSIA USING ONLY UKRAINIAN BALLISTIC AND CRUISE MISSILES",
+        "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "জেলেনস্কি শুধুমাত্র ইউক্রেনীয় ব্যালিস্টিক এবং ক্রুজ মিসাইল ব্যবহার করে রাশিয়ার উপর হামলার প্রশংসা করেছেন",
+        "summary": "ইউক্রেনের নেতা বলেছেন যে দেশটি বছরের শেষের আগে তার দেশে তৈরি ব্যালিস্টিক ক্ষেপণাস্ত্রগুলিকে কার্যকরী কাজে লাগানোর লক্ষ্য অর্জন করেছে।",
+        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "e88f13c3ad45ae034632d95edf3baff9",
+      "category": "stock",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "08:01 UTC",
+      "source_link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "en": {
+        "title": "PREDICTION MARKET ODDS OF LUTNICK LEAVING COMMERCE FALL AFTER SENATE HEARING",
+        "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "সেনেটের শুনানির পর Lutnick ছেড়ে কমার্স পতনের পূর্বাভাস বাজারের মতভেদ",
+        "summary": "আইন প্রণেতারা মার্কিন চিপ রপ্তানি নিয়ন্ত্রণ নিয়ে বাণিজ্য সচিব হাওয়ার্ড লুটনিককে প্রশ্ন করেছিলেন। প্রেসিডেন্ট ডোনাল্ড ট্রাম্প বলেছেন লুটনিক নিজেকে ভালোভাবে রক্ষা করেছেন।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "81312349b3db592ca181612770635ccb",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "08:02 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMnIxUmdHVjJfaEJDUWh6UEtYMmgyWmpNYy1ITG1XcXpyWjJmYXRTaU9hdlctTXZtbG85QXdGNlZTQ2VzRWdlSXRvcm5ZTEN5dm9JYndvdzc5X05sajJsUG14VkR4SWZIRk9NcmdHM3EzX0oweE9Oak1VSE1SVVhORlNQUFNweE9yU1NSckFtbjktQzR1dmwzTXNiRC11Y2ZhZGItNURmaXgwUmNtUVROV0MtV3QybU5tMHBfbm5oUEJQQnd6SXBOVV82UVFLQWdUcjk5VTdQbTNuR1M5TldF?oc=5",
+      "en": {
+        "title": "IRAN IN 2027: THE LONGEST NIGHT HAS PASSED BUT REGION’S ENERGY SECTOR STILL FACES PERILS",
+        "summary": "Iran in 2027: The longest night has passed but region’s energy sector still faces perils. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "2027 সালে ইরান: দীর্ঘতম রাত পেরিয়ে গেছে কিন্তু এই অঞ্চলের জ্বালানি খাত এখনও বিপদের সম্মুখীন",
+        "summary": "2027 সালে ইরান: দীর্ঘতম রাত পেরিয়ে গেছে কিন্তু এই অঞ্চলের জ্বালানি খাত এখনও বিপদের সম্মুখীন। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "a2eb9a48e7d10b6391a43efba34fabdb",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "08:02 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQThvR0ZRZUczOUdJVWpNYXBlbkVlX0tCbzZXLWpDZnFNcDM1WWFaV2lNdmxoRDVON0MtS0pLajhlWUFINmx0WUV6bTNHazJGMHdhNWpFOGJkRUVBVjd1YnR3VWluUFlCV0ZCRVBjLUVVRURTYWVoQmNDd3RhMGFnOHhzeWhUem5PYXRWQU5xeDFvUFNhSzdyMEowVnhNem9Hb2tEcDNwak9vcGM2YmR0cVRydE9WdzNpNXVYTy12SkpwTEk?oc=5",
+      "en": {
+        "title": "HOUTHIS HIT 'SENSITIVE TARGET' IN RIYADH, SAUDI COALITION DENIES SANAA PALACE STRIKE - TÜRKIYE TODAY",
+        "summary": "Houthis hit 'sensitive target' in Riyadh, Saudi coalition denies Sanaa palace strike - Türkiye Today. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "হুথিরা রিয়াদে 'সংবেদনশীল লক্ষ্যে' আঘাত করেছে, সৌদি জোট সানা প্রাসাদ স্ট্রাইক অস্বীকার করেছে - Türkiye Today",
+        "summary": "হুথিরা রিয়াদে 'সংবেদনশীল লক্ষ্যবস্তু'কে আঘাত করেছে, সৌদি জোট সানা প্রাসাদ স্ট্রাইক অস্বীকার করেছে - Türkiye Today. প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "db8b69bde7a746522f073ee6aa0a38e5",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "08:02 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4VDhTNWx5NzVsdzlvd3Fva21hRVZkb2RBaFBibjFaUmVCSVMzY195UkJBRlZWY0VtU2ZWeEpnanFHS0JUY0tkTDNTY21EbHhjVHp5ZVZPcHl4bXRYalFwSmZ6TEszNlZPUzg0NFU4RFd6c0ZHd1B4TWRBeVNJN1k?oc=5",
+      "en": {
+        "title": "RUSSIA STRIKES MILITARY CARGO SHIP IN ODESA",
+        "summary": "Russia strikes military cargo ship in Odesa. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "ওডেসায় সামরিক কার্গো জাহাজে হামলা চালিয়েছে রাশিয়া",
+        "summary": "ওডেসায় সামরিক কার্গো জাহাজে হামলা চালিয়েছে রাশিয়া। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
+    {
+      "id": "49b0212f3e057477ced49022f271901f",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "BEARISH",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "08:02 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ2ZvZGVGOXlVdmx2ajk3RWtDUlFqMVg3V2QxdTBuS1ZzVlQ4T1lYN1JsaUhQak5yZ2tGRVItV2JhLUtNdXBMZy1WQTM5RFA0RlotMDBfTWdmMGlKMXUyOXRCVTBOR285VlJlcUhLQkRobjJBVEcyaGNKRWljVDAwNktMR2dpXy1ZalZpUXVrZC11NEFDOG9Bc053T0EwdF8yMThTOXlKQTZiRWhJZlBZ?oc=5",
+      "en": {
+        "title": "US AIR FORCE WAS UNPREPARED FOR IRAN WAR, SECRET RAND STUDY FOUND: REPORT",
+        "summary": "US Air Force Was Unprepared for Iran War, Secret RAND Study Found: Report. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
+      },
+      "bn": {
+        "title": "মার্কিন বিমান বাহিনী ইরান যুদ্ধের জন্য অপ্রস্তুত ছিল, গোপন RAND স্টাডি পাওয়া গেছে: রিপোর্ট",
+        "summary": "মার্কিন বিমান বাহিনী ইরান যুদ্ধের জন্য অপ্রস্তুত ছিল, গোপন RAND স্টাডি পাওয়া গেছে: রিপোর্ট। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
+      }
+    },
+    {
+      "id": "ba6ce61831e5e900b98d5238c86f55a0",
+      "category": "war",
+      "is_urgent": true,
+      "badge": "BREAKING INTEL",
+      "sentiment": "HIGH VOLATILITY",
+      "impact_score": 9,
+      "tickers": [
+        "$MACRO"
+      ],
+      "published_at": "08:02 UTC",
+      "source_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTduNFV0dE92VzNfa2pLb2RqTm9TNzNiQnVrVF80aE1nbFI1aElPRF9ZQ2hKZmJKa2wtaF8tZUpJa09ONkJ1WmtKR0tpQXpWRHh3SlpIVlZ1SjFEanRZc0oxR3JOVVd2VnBhRVBWaDlxZlFnUnVfUmtlUmR1WVI0a2RXbXNiR2JVYU5admNDUF8wNkpxU2lwUWJWRlhuVm52a0g1V1JSMVpGRlNDdjMtUzcxY21sZw?oc=5",
+      "en": {
+        "title": "ISRAEL INDICTS AIR FORCE MAJOR OVER $52,000 IN POLYMARKET BETS ON IRAN STRIKES",
+        "summary": "Israel Indicts Air Force Major Over $52,000 in Polymarket Bets on Iran Strikes. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
+        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
+      },
+      "bn": {
+        "title": "ইরানের হামলায় পলিমার্কেট বাজিতে ইসরায়েল এয়ার ফোর্স মেজরকে $52,000 এরও বেশি অভিযুক্ত করেছে",
+        "summary": "ইরানের হামলায় পলিমার্কেট বেটে $52,000 এর বেশি ইসরায়েল বিমান বাহিনীর প্রধানকে অভিযুক্ত করেছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
+        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
+      }
+    },
     {
       "id": "1d94aa7b8477472d2b7e84fa9dd877b4",
       "category": "crypto",
@@ -2455,375 +2829,6 @@
         "title": "অতি ধনীদের জন্য JPMorgan এর ব্যাংকাররা AI এজেন্টদের একটি ছোট বাহিনী পাচ্ছে",
         "summary": "JPMorgan তার প্রায় 11,000 সম্পদ উপদেষ্টাদের প্রত্যেককে 25 টিরও বেশি AI এজেন্ট একটি সিস্টেম থেকে দিচ্ছে যা শীর্ষ ব্যাঙ্কারদের আচরণ অনুকরণ করার জন্য ডিজাইন করা হয়েছে।",
         "key_point": "[$JPM | প্রভাব: 9/10] $JPM-এ উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "ffde82c010b90b95b11fca3700a076b5",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "19:43 UTC",
-      "source_link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "en": {
-        "title": "THE MOST POPULAR MONEYIST COLUMN OF 2026 CAME FROM A MAN IN HIS 70S WORKING AT WALMART",
-        "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "2026 সালের সবচেয়ে জনপ্রিয় মানিস্ট কলামটি ওয়ালমার্টে কর্মরত 70-এর দশকের একজন ব্যক্তির কাছ থেকে এসেছে",
-        "summary": "অন্যান্য জনপ্রিয় চিঠিগুলি সামাজিক নিরাপত্তার ভবিষ্যত এবং ইতালিতে $8,000 ট্রিপ নিয়ে বৈবাহিক বিরোধের বিষয়ে উদ্বিগ্ন।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "5543528bb16432f2fa9ef509bdad6f47",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$BTC"
-      ],
-      "published_at": "19:43 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc3g3VE5BaFVjMzRvLUJ2NUppUkN1d3Z4cThmNExtZVVtMGp3c0JSQ0NGRWt5LU96NVdsVF9FOVczTzFSdkdzM24wZHFscjNGRU81SmNlN29ubFd4NVlGaFl3RXRtUUVyeGN6QW9XRWRFRXpXUVRBdzZSS19FMjFKc1JGbVdYakgwTW1XZjl3X3BEazFFdGdWZDJweXZaOXgzVW5FTFJDTzhrSTg?oc=5",
-      "en": {
-        "title": "BITCOIN ETF INFLOWS RETURN WITH RECORD SHORT INTEREST HANGING OVER BLACKROCK’S IBIT",
-        "summary": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$BTC | IMPACT: 9/10] Expect elevated two-way volatility in $BTC; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "ব্ল্যাকরকের আইবিআইটি-এর উপর ঝুলন্ত রেকর্ড স্বল্প সুদের সাথে বিটকয়েন ইটিএফ প্রবাহ রিটার্ন",
-        "summary": "বিটকয়েন ETF ইনফ্লো রিটার্ন ব্ল্যাকরকের IBIT এর উপর ঝুলন্ত রেকর্ড স্বল্প সুদের সাথে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$BTC | প্রভাব: 9/10] $BTC-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "e60afaeefdad02e2ef463b8344d15846",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$SOL",
-        "$XRP"
-      ],
-      "published_at": "19:43 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMlJfay1IVVItSFg2N0I0OVZ4S2J5SS1vTTBWc1JxX1otajh4a3pOdlRacWZJSkp3NEZtLUF1QldMQ1pETnpmeVBjeFRVUTA2MWQ5VmhnUFlJTkZZbFBla2lGMEJWUnozODMxWjIzdmZ4YTZzQjdGT0NmZWc3aFdldWJFWlBmS1loZjVkMUREOGR1QQ?oc=5",
-      "en": {
-        "title": "XRP AND SOLANA ETFS ARE DEFYING THE 2026 CRYPTO BEAR MARKET",
-        "summary": "XRP and Solana ETFs Are Defying the 2026 Crypto Bear Market. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$SOL, $XRP | IMPACT: 9/10] Expect elevated two-way volatility in $SOL, $XRP; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "XRP এবং Solana ETFs 2026 ক্রিপ্টো বিয়ার মার্কেটকে অস্বীকার করছে",
-        "summary": "XRP এবং Solana ETFs 2026 ক্রিপ্টো বিয়ার মার্কেটকে অস্বীকার করছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$SOL, $XRP | প্রভাব: 9/10] $SOL, $XRP-এ উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "7ebfa5ad8884044b8e14539b95c00fd4",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "19:43 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTFpKV3labFd5empZS0xFUF8xMk9adkJLaGtDcXRNZ3VOZGtVVlowRzZYLXNPbVNoMWZRT0dTbnU0VHNyOE5DXzZlUGhyWEJzYXhibldReVEtSTkwWW9FWUJIdzdoeWFJRHIxbnJubWdzeDhtMEktX3ExMXFTTmhwa3FYVVZmS00tc0N5Yzlub0NoZw?oc=5",
-      "en": {
-        "title": "EGYPT, ERITREA FMS DISCUSS BILATERAL TIES AND RED SEA SECURITY",
-        "summary": "Egypt, Eritrea FMs discuss bilateral ties and Red Sea security. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "মিশর, ইরিত্রিয়ার এফএম দ্বিপাক্ষিক সম্পর্ক এবং লোহিত সাগরের নিরাপত্তা নিয়ে আলোচনা করেছে",
-        "summary": "মিশর, ইরিত্রিয়ার এফএম দ্বিপাক্ষিক সম্পর্ক এবং লোহিত সাগরের নিরাপত্তা নিয়ে আলোচনা করেছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "d0aa940f4ec896fe264d98a683caf30e",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BEARISH",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "19:43 UTC",
-      "source_link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "en": {
-        "title": "ZELENSKY WARNS OF POTENTIAL 'MASSIVE' RUSSIAN STRIKES AHEAD OF NEXT CEASEFIRE",
-        "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "জেলেনস্কি পরবর্তী যুদ্ধবিরতির আগে সম্ভাব্য 'বিশাল' রাশিয়ান হামলার বিষয়ে সতর্ক করেছেন",
-        "summary": "কিয়েভে একটি ধর্মঘটে একজন নিহত এবং 13 জন আহত হওয়ার পরে তার সতর্কতা আসে, জাপোরিঝিয়া এবং ওডেসাতেও হামলার খবর পাওয়া গেছে।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "1ac852d360be71d8e45a34e10bb2accc",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "19:43 UTC",
-      "source_link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "en": {
-        "title": "TURKEY PUT HAMAS CHIEF UNDER PROTECTION OVER ISRAEL ASSASSINATION FEARS, PALESTINIAN OFFICIAL TELLS BBC",
-        "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "ফিলিস্তিনি কর্মকর্তা বিবিসিকে বলেছেন তুরস্ক হামাস প্রধানকে ইসরাইল হত্যার আশঙ্কায় সুরক্ষায় রেখেছে",
-        "summary": "কর্মকর্তার দাবি, তুরস্ক খলিল আল-হাইয়াকে বলেছে যে তারা সেখানে হামাস নেতাদের হত্যার ইসরায়েলি ষড়যন্ত্রের ইঙ্গিত দিয়ে গোপন বার্তাগুলি ট্র্যাক করেছে।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "f22cff131a1825b8f6b3afc6bee6ad23",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "19:43 UTC",
-      "source_link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "en": {
-        "title": "BRUCE WILLIS' WIFE CALLS FOR US DEMENTIA REGISTRY",
-        "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "ব্রুস উইলিসের স্ত্রী মার্কিন ডিমেনশিয়া রেজিস্ট্রি করার আহ্বান জানিয়েছেন",
-        "summary": "এমা হেমিং উইলিস বলেছেন যে এটি তার স্বামীর বিখ্যাত সিনেমা লাইন বলার ক্ষমতা নিয়ে গেছে এমন অবস্থার বিষয়ে গবেষণা বাড়াবে।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "f8d1ac883cfd5c9f75bc9bf8f8193ac5",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BEARISH",
-      "impact_score": 9,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "19:43 UTC",
-      "source_link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "en": {
-        "title": "AL JAZEERA NETWORK BANNED FROM OPERATING IN PAKISTAN",
-        "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-        "key_point": "[$MACRO | IMPACT: 9/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "পাকিস্তানে আল জাজিরা নেটওয়ার্কের কার্যক্রম নিষিদ্ধ",
-        "summary": "সম্প্রচারকারী বলছে, জঙ্গি হামলার কভারেজের কারণে আংশিকভাবে করা এই পদক্ষেপ সংবাদপত্রের স্বাধীনতাকে ক্ষুণ্ন করে।",
-        "key_point": "[$MACRO | প্রভাব: 9/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "211a526a7b9b257600f4d2ead5dd0866",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 8,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "19:43 UTC",
-      "source_link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "en": {
-        "title": "BOKO HARAM KILLS 56 CHAD SOLDIERS NEAR NIGER BORDER, ARMY SAYS",
-        "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-        "key_point": "[$MACRO | IMPACT: 8/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "নাইজার সীমান্তের কাছে বোকো হারাম ৫৬ চাদ সৈন্যকে হত্যা করেছে, সেনাবাহিনী বলছে",
-        "summary": "হামলা, লেক চাদ অঞ্চলে, পশ্চিম আফ্রিকার বেশ কয়েকটি দেশকে প্রভাবিত করে জিহাদি সহিংসতার পুনরুত্থানের মধ্যে আসে।",
-        "key_point": "[$MACRO | প্রভাব: 8/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "a609667be54eea377c3386c59dd69d83",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "HIGH VOLATILITY",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "15:38 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU2tFbHQtZ1MxRGJRTW1TazhqY0wxdHZBUEwtQ0o3MjBpc1Byc1k3QURuaE45c21HcTVIeElOZnpxaTZMcXBORElZeGVNRG1ZY2pkdVdWa3hmc2thdTVuM1hsWDN3bHh4S2JzR3F5QzZ0SGdaVE5ZcGhBaWpSb1BhalFlXy1CNjFscnVGTzgxamtHWk5ya05TN1lwVkpmZHM0QkZkM0NB?oc=5",
-      "en": {
-        "title": "RIVER DISTRICT NEARLY SECURES $99M FOR SHOSHONE ACQUISITION",
-        "summary": "River district nearly secures $99M for Shoshone acquisition. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Expect elevated two-way volatility in $MACRO; keep tight risk parameters."
-      },
-      "bn": {
-        "title": "শোশোন অধিগ্রহণের জন্য নদী জেলা প্রায় $99M সুরক্ষিত করে",
-        "summary": "শোশোন অধিগ্রহণের জন্য নদী জেলা প্রায় $99M সুরক্ষিত করে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে উচ্চতর দ্বি-মুখী অস্থিরতা প্রত্যাশা করুন; আঁট ঝুঁকি পরামিতি রাখুন."
-      }
-    },
-    {
-      "id": "f54d544be456e81db4699bc1af751b6c",
-      "category": "stock",
-      "is_urgent": true,
-      "badge": "EARNINGS INTEL",
-      "sentiment": "BULLISH",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "15:38 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0FSa1MtM3JmcVdIZkg2SXFlR1BIUVp3Tlo1Q25WSXM2bHJSN0xSMEVDd3JkQUpLd3hEd3poMWJRcm9lZ1BJTmxHT3FOeVFYUVQ5X19NcnFqOEl6ZWs0anVjVWFHa2k0OTR1dng3emVVY3Z5QU1vQnd5a0pIbTNaNXRaZl9ST1VCYWtOblVQWlYxbE9zenNiWFM4bW1odHE4d0d5eQ?oc=5",
-      "en": {
-        "title": "IS DEERE (DE) A BARGAIN FOLLOWING WEAK EARNINGS AND CAUTIOUS 2027 GUIDANCE?",
-        "summary": "Is Deere (DE) A Bargain Following Weak Earnings And Cautious 2027 Guidance?. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Positive momentum catalyst for $MACRO; monitor breakout volume and long positioning."
-      },
-      "bn": {
-        "title": "Deere (DE) কি দুর্বল উপার্জন এবং সতর্ক 2027 নির্দেশিকা অনুসরণ করে একটি চুক্তি?",
-        "summary": "Deere (DE) কি দুর্বল উপার্জন এবং সতর্ক 2027 নির্দেশিকা অনুসরণ করে একটি চুক্তি? প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-এর জন্য ইতিবাচক গতির অনুঘটক; ব্রেকআউট ভলিউম এবং দীর্ঘ অবস্থান নিরীক্ষণ।"
-      }
-    },
-    {
-      "id": "6a9c026901bdcf82d8c9efaaca2fc836",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "SECURITY ALERT",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "15:38 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR19ZcUFpbkVKb3FvUC1EY2ctMDBZNDFtUDZmQzhaYnNmeDZqZHZzWmtqRHp4OVhNOHZOMXQxanU4ZlBsZlhOZmIwckJ0MjctdjZqUDZfRWk5Z1FYYTY4TVlkYXliX284V0RRYXV0SzRIcVFMU05jVEJxbzJKQk5MTjFEMTg2Ul91cllkZnhWZ29WeWVYVmdzVUJ3MlA2TEF2MjVKdzlxMHU0NkVQajQ4QTFMMUdST3NYVWpNXzRqVi1MbDJrVHFfMkJ6V0NCZUFURGQ0TXRlRW42MFpWTldWOGppRDRoY2Ru?oc=5",
-      "en": {
-        "title": "CRYPTO HACKS AND QUANTUM COMPUTING FEARS ARE GROWING. WILL YOUR CRYPTO HOLDINGS BE SAFE IN 2027? - 24/7 WALL ST.",
-        "summary": "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "ক্রিপ্টো হ্যাকস এবং কোয়ান্টাম কম্পিউটিং ভয় বাড়ছে। আপনার ক্রিপ্টো হোল্ডিংস কি 2027 সালে নিরাপদ হবে? - 24/7 ওয়াল সেন্ট।",
-        "summary": "ক্রিপ্টো হ্যাকস এবং কোয়ান্টাম কম্পিউটিং ভয় বাড়ছে। আপনার ক্রিপ্টো হোল্ডিংস কি 2027 সালে নিরাপদ হবে? - 24/7 ওয়াল সেন্ট. প্রাতিষ্ঠানিক ডেস্ক এই উন্নয়ন অনুসরণ করে অর্ডার বুকের তারল্য এবং সেক্টর পজিশনিং পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "002241cfb179152a03f2eea0dc5e0ffc",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BULLISH",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "15:38 UTC",
-      "source_link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "en": {
-        "title": "AI ADVANCES PUT BANKS’ QUANTUM SECURITY PLANS ON A 2027 FAST TRACK: DANNY RYAN",
-        "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Positive momentum catalyst for $MACRO; monitor breakout volume and long positioning."
-      },
-      "bn": {
-        "title": "এআই অগ্রগতি ব্যাঙ্কের কোয়ান্টাম সুরক্ষা পরিকল্পনাগুলিকে 2027 ফাস্ট ট্র্যাকে রাখে: ড্যানি রায়ান",
-        "summary": "Etherealize-এর সহ-প্রতিষ্ঠাতা ড্যানি রায়ানের মতে, এআই অগ্রগতিগুলি ব্যাংকগুলিকে তাদের নিরাপত্তা ব্যবস্থাগুলিকে প্রত্যাশার চেয়ে কয়েক বছর আগে আপগ্রেড করার জন্য চাপ দিচ্ছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-এর জন্য ইতিবাচক গতির অনুঘটক; ব্রেকআউট ভলিউম এবং দীর্ঘ অবস্থান নিরীক্ষণ।"
-      }
-    },
-    {
-      "id": "434f86e5d31f17be8a212827c28bd3f8",
-      "category": "crypto",
-      "is_urgent": true,
-      "badge": "SECURITY ALERT",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "15:38 UTC",
-      "source_link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "en": {
-        "title": "BUTTER NETWORK URGES USERS TO REVOKE TOKEN APPROVALS AS EXPLOIT LOSSES TOP $3 MILLION",
-        "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "বাটার নেটওয়ার্ক ব্যবহারকারীদের টোকেন অনুমোদন প্রত্যাহার করার জন্য অনুরোধ করে কারণ লোকসান সর্বোচ্চ $3 মিলিয়ন",
-        "summary": "বাটার নেটওয়ার্ক জড়িত একটি স্মার্ট চুক্তি শোষণ ক্রিপ্টো মানিব্যাগ থেকে আনুমানিক $3.2 মিলিয়ন নিষ্কাশন করেছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "caa8264b9df7fcd51304c3b674b57911",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "15:38 UTC",
-      "source_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0M4Sy04V2tDWDFpcllHa3JCNURjQlRVb0ZOaFl1RFZoZTlpcjRHdUN0R05zcGtnYUEtbXhuWGphUENhV3MtYlVBZHRZZ3ZxV1htb1ctLV91a1lfY2ZkeDFLeHM2ekp4MkY5N3JzdXhzM1lnS3FZTnFJVkJQcmxIbFpORzdzbFpRVGpVb0tXSVQ3WWhoR1Y0ZUhhS2NIM3R3ZXfSAacBQVVfeXFMUGQwMlgwdHRrZ0JMUkcxNFJOZmtfVWdsSlpjRE1aVHNHWFJITWZiZmJ2T0xOUlZFYkRELWhUdzZhSjBsMThteVR2dlkxdVdSZ3VLNnN0THZ6ZVIwM3VhMDFodkhXd1NXZkpsTjlkemJBUkNQWEI3d2FtMG1SNElydHFyNFBxNWdOcGpGenZyUnAxaHotaTR5XzBvMHRFZ3JsellpVXpaLUU?oc=5",
-      "en": {
-        "title": "US WARSHIP SPOTTED OFF CUBAN COAST AS FEARS OF A STRIKE GROW",
-        "summary": "US warship spotted off Cuban coast as fears of a strike grow. Institutional desks are monitoring order book liquidity and sector positioning following this development.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "কিউবার উপকূলে মার্কিন যুদ্ধজাহাজ দেখা গেছে, যখন হামলার আশঙ্কা বাড়ছে",
-        "summary": "কিউবার উপকূলে মার্কিন যুদ্ধজাহাজ দেখা গেছে, যখন হামলার আশঙ্কা বাড়ছে। প্রাতিষ্ঠানিক ডেস্কগুলি এই বিকাশের পরে অর্ডার বুকের তারল্য এবং সেক্টরের অবস্থান পর্যবেক্ষণ করছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
-      }
-    },
-    {
-      "id": "a14b58e08181c04259382c35655fe81a",
-      "category": "war",
-      "is_urgent": true,
-      "badge": "BREAKING INTEL",
-      "sentiment": "BEARISH",
-      "impact_score": 10,
-      "tickers": [
-        "$MACRO"
-      ],
-      "published_at": "15:38 UTC",
-      "source_link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "en": {
-        "title": "FINLAND ACCUSES RUSSIA OF NEW AIRSPACE VIOLATION, DAYS AFTER SHOOTING DOWN SUSPECTED MISSILE",
-        "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-        "key_point": "[$MACRO | IMPACT: 10/10] Downside pressure expected on $MACRO; watch support levels and institutional hedging flows."
-      },
-      "bn": {
-        "title": "সন্দেহভাজন ক্ষেপণাস্ত্র ভূপাতিত করার কয়েকদিন পর ফিনল্যান্ড নতুন আকাশসীমা লঙ্ঘনের জন্য রাশিয়াকে অভিযুক্ত করেছে",
-        "summary": "ফিনল্যান্ডের প্রতিরক্ষা মন্ত্রী বলেছেন যে এটি \"সন্দেহজনক আঞ্চলিক লঙ্ঘন\" গুরুত্ব সহকারে নিয়েছে এবং একটি তদন্ত শুরু করা হয়েছে।",
-        "key_point": "[$MACRO | প্রভাব: 10/10] $MACRO-তে নিম্নমুখী চাপ প্রত্যাশিত; সাপোর্ট লেভেল এবং প্রাতিষ্ঠানিক হেজিং প্রবাহ দেখুন।"
       }
     }
   ]
